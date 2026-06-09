@@ -1,0 +1,13 @@
+# Security policy
+
+## Supported versions
+
+Only the latest commit on the default branch is supported.
+
+## Reporting a vulnerability
+
+**Please do not open a public GitHub issue for security vulnerabilities.**
+
+Email **lxveace@proton.me** directly to report a security issue. Include a description of the issue, steps to reproduce, and potential impact. You can expect an acknowledgment within 72 hours.
+
+This repository contains documentation, guides, and reference material for personal security-research and hardware projects. It does not ship production software or libraries, so most security reports will relate to misleading/harmful guidance rather than exploitable code. All reports are taken seriously regardless.
