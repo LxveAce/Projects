@@ -1008,13 +1008,13 @@ All ESP32 devices communicate at **115200 baud** over USB serial.
 
 | Board | Firmware | Flash Method | Firmware File |
 |-------|----------|-------------|---------------|
-| Lonely Binary Gold #1 | ESP32 Marauder | [ESP Terminator](https://espterminator.com/) or esptool | `_multiboardS3.bin` (ESP32-S3) |
-| Lonely Binary Gold #2 | Marauder (Flock mode) OR [flock-you](https://github.com/colonelpanichacks/flock-you) | ESP Terminator / PlatformIO | Same S3 variant |
-| Lonely Binary Gold #3 | [ESP32-AirTag-Scanner](https://github.com/MatthewKuKanich/ESP32-AirTag-Scanner) | Arduino IDE | Select "ESP32S3 Dev Module" |
+| Lonely Binary Gold #1 | ESP32 Marauder | [ESP Terminator](https://espterminator.com/) or esptool | classic-ESP32 (WROOM) Marauder build — **not** `_multiboardS3.bin` |
+| Lonely Binary Gold #2 | Marauder (Flock mode) OR [flock-you](https://github.com/colonelpanichacks/flock-you) | ESP Terminator / PlatformIO | Same classic-ESP32 (WROOM) build |
+| Lonely Binary Gold #3 | [ESP32-AirTag-Scanner](https://github.com/MatthewKuKanich/ESP32-AirTag-Scanner) | Arduino IDE | Select "ESP32 Dev Module" (classic) |
 | Heltec LoRa V3 | Meshtastic | [flasher.meshtastic.org](https://flasher.meshtastic.org/) | Select "Heltec V3" |
 | ESP32-WROOM-32 | [Sky-Spy](https://github.com/colonelpanichacks/Sky-Spy) (Drone RemoteID) | PlatformIO | `pio run -e seeed_xiao_esp32s3 --target upload` |
 
-**Note:** The Lonely Binary Gold is an **ESP32-S3** (not WROOM-32). Use S3-specific firmware variants.
+**Note:** The Lonely Binary Gold boards are **classic ESP32 (WROOM-32E, 16 MB, CH340)** — **not** ESP32-S3. Hardware-verified: `esptool` reports `Device: ESP32`, and the S3 image `_multiboardS3.bin` **fails preflight** on them. Use the **classic-ESP32 / WROOM** firmware variants, not S3.
 
 **Marauder flashing via esptool (CLI):**
 ```bash
