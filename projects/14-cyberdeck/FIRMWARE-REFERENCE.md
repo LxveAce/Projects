@@ -39,8 +39,8 @@ Last updated: 2026-06-09
 - **Version:** v1.12.1
 - **GitHub:** https://github.com/justcallmekoko/ESP32Marauder
 - **Supported Boards:**
-  - ESP32 classic (WROOM/DevKit)
-  - ESP32-S3: v6, v6.1, v7, MultiBoardS3, Lonely Binary Gold
+  - ESP32 classic (WROOM/DevKit) — includes **Lonely Binary Gold** (WROOM-32E, hardware-verified `Device: ESP32`)
+  - ESP32-S3: v6, v6.1, v7, MultiBoardS3
   - ESP32-C5: v8 (dual-band 2.4/5 GHz)
   - CYD: community forks only (Fr4nkFletcher, Tony7466)
 - **Flash Method:** esptool.py or Marauder Web Flasher
