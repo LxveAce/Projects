@@ -148,7 +148,7 @@ All items purchased via Amazon and specialty PCB shops. Organized by category wi
 
 ---
 
-## Custom DIY PCBs (Order #REDACTED)
+## Custom DIY PCBs
 
 | # | Product | SKU | Price | Notes |
 |---|---------|-----|-------|-------|
