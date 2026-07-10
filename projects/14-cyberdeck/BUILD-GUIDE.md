@@ -248,9 +248,9 @@ Run these checks before continuing:
 
 ## 2. ESP32 Marauder -- Gold #1 + CYD #1
 
-**Board:** Lonely Binary ESP32 Gold #1 (ESP32-S3, IPEX antenna connector)
+**Board:** Lonely Binary ESP32 Gold #1 (classic ESP32 / WROOM-32E, IPEX antenna connector — hardware-verified `Device: ESP32`, not S3)
 **Display:** CYD 2.8" Touchscreen #1 (plugs into Gold #1 for touchscreen Marauder GUI)
-**Firmware:** ESP32 Marauder v1.12.1+ (MultiBoard S3 variant)
+**Firmware:** ESP32 Marauder v1.12.1+ (classic ESP32 / WROOM variant — the S3 `_multiboardS3.bin` fails preflight here)
 **Deck role:** Primary 2.4GHz WiFi/BLE offensive toolkit with touchscreen control
 **SMA port:** SMA #1
 
@@ -522,9 +522,10 @@ chip is in Gold #2 before flashing:
    ```bash
    esptool.py --port /dev/ttyUSB0 chip_id
    ```
-2. Check the output:
-   - `Chip is ESP32-S3` -- use the MultiBoard S3 Marauder firmware (same as Gold #1).
-   - `Chip is ESP32` (WROOM) -- use the standard ESP32 (WROOM) Marauder firmware.
+2. Check the output — on all three of your Gold boards this reports `Chip is ESP32` (they are
+   classic WROOM-32E, hardware-verified):
+   - `Chip is ESP32` (WROOM) -- use the standard ESP32 (WROOM) Marauder firmware. **← your Gold boards.**
+   - `Chip is ESP32-S3` -- (would use the MultiBoard S3 firmware, but none of your Golds are S3).
 
 ### 5.2 Flash Marauder for Flock Mode (Primary Path)
 
@@ -565,8 +566,8 @@ If you want a purpose-built Flock scanner instead of Marauder:
    ```
 
 3. **Verify the build target matches your chip.** Open `platformio.ini` and check the
-   `[env]` sections. You need an environment that targets classic ESP32 (if your Gold is
-   WROOM) or ESP32-S3 (if your Gold is S3).
+   `[env]` sections. Your Gold boards are classic ESP32 (WROOM-32E), so pick the
+   classic-ESP32 environment — not an ESP32-S3 one.
 
 4. Build and flash:
    ```bash
@@ -599,7 +600,7 @@ If you want a purpose-built Flock scanner instead of Marauder:
 
 ## 6. BLE Scanner / Chasing Your Tail -- Gold #3
 
-**Board:** Lonely Binary ESP32 Gold #3 (classic ESP32 or S3)
+**Board:** Lonely Binary ESP32 Gold #3 (classic ESP32 / WROOM-32E — hardware-verified, not S3)
 **Firmware:** ESP32 AirTag Scanner or Chasing Your Tail NG (combined BLE tracker detection)
 **Deck role:** Detect BLE trackers (AirTags, Tiles, SmartTags) and persistent BLE followers
 **SMA port:** SMA #3

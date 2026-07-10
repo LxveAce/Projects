@@ -7,7 +7,7 @@
 
 **Last updated:** 2026-06-12
 **Project:** `<HOME>\Projects` (Security & Hardware Projects Repo)
-**GitHub:** https://github.com/LxveAce/Projects (private)
+**GitHub:** https://github.com/LxveAce/Projects (public)
 
 > **⏯ ACTIVE / MID-FLIGHT TASK:** Pi 5 → Kali headless bring-up. Full resume state in
 > **`projects/14-cyberdeck/PI-KALI-BRINGUP-RESUME.md`** — start there. SD is written + staged
@@ -278,7 +278,7 @@ directly and verified):
 ## Repo state (as of 2026-06-07 — both clean & pushed)
 
 **Two repos, both authored as LxveAce, fully pushed:**
-1. **`LxveAce/Projects`** (private) — the kit/cyberdeck repo. Latest: projects 15/16 + their
+1. **`LxveAce/Projects`** (public) — the kit/cyberdeck repo. Latest: projects 15/16 + their
    cyberdeck integrations. Contains `projects/01..16/`, `14-cyberdeck/integrations/` (index +
    exemplar + project guides 01-13,15,16 + 8 `parts/` guides), and a **mirror** of the GUI under
    `14-cyberdeck/integrations/01-esp32-marauder/headless-marauder-gui/`.
