@@ -122,8 +122,9 @@ and confirmations, not by crippling the hardware.
   7" panel.
 - **Which nodes get the duress/anti-forensic gate** (Horizon 3) — and the C2/T2 eFuse-before-burn
   decision already logged in the Suicide-Marauder notes.
-- **Marauder "Lonely Binary Gold" chip identity** (classic vs S3) — still unresolved in the docs;
-  affects flash offsets for those three owned boards.
+- ~~**Marauder "Lonely Binary Gold" chip identity** (classic vs S3)~~ — **RESOLVED:** classic ESP32
+  (WROOM-32E, CH340), hardware-verified (`esptool` → `Device: ESP32`; the S3 `_multiboardS3.bin` fails
+  preflight). Flash the classic-ESP32 / WROOM Marauder build. Docs corrected 2026-07-02.
 
 ---
 

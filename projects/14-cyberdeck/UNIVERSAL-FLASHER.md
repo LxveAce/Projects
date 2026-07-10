@@ -256,10 +256,10 @@ USB device connected
 │ Flasher  │ Control  │ Monitor  │ Devices  │ Guide       │
 ├──────────┴──────────┴──────────┴──────────┴─────────────┤
 │                                                          │
-│  Connected: COM3 — ESP32-S3 (Lonely Binary Gold)         │
+│  Connected: COM3 — ESP32 (Lonely Binary Gold)            │
 │                                                          │
 │  ┌─ Device ─────────┐  ┌─ Firmware ──────────────────┐  │
-│  │ ESP32-S3 (Gold)  ▼│  │ ESP32 Marauder v1.12.1    ▼│  │
+│  │ ESP32 (Gold)     ▼│  │ ESP32 Marauder v1.12.1    ▼│  │
 │  └──────────────────┘  │ GhostESP v1.9.10            │  │
 │                         │ Bruce v1.15                  │  │
 │  ┌─ Flash Mode ─────┐  │ Flock-You (promiscuous-dev)  │  │
