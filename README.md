@@ -1,30 +1,46 @@
+<div align="center">
+
 # Security & Hardware Projects
 
-A curated collection of cybersecurity, wireless, and hardware hacking projects -- from ESP32 tools to mesh networking to surveillance detection. Each project has its own folder with deep research, step-by-step build guides, and resource links. The flagship is a 14-device Pelican 1300 cyberdeck (Project 14) that consolidates the integrable projects into a single field-portable rig.
+### A self-taught cyberdeck and wireless-security build log
 
-This is a self-taught, hobby-driven security-research and hardware portfolio. Everything here is documentation, research, and build notes -- not production software.
+19 projects, one 14-device Pelican 1300 cyberdeck, all real build notes — no vaporware.
 
-**General Resource Hub:** [BushidoUK/Open-source-tools-for-CTI](https://github.com/BushidoUK/Open-source-tools-for-CTI)
+[![License](https://img.shields.io/github/license/LxveAce/Projects?style=for-the-badge&color=7c3aed)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/LxveAce/Projects?style=for-the-badge&color=7c3aed)](https://github.com/LxveAce/Projects/commits/main)
+[![Stars](https://img.shields.io/github/stars/LxveAce/Projects?style=for-the-badge&color=7c3aed)](https://github.com/LxveAce/Projects/stargazers)
+
+**[Cyberdeck build](projects/14-cyberdeck/)** · **[Project directory](#project-directory)** · **[Hardware inventory](INVENTORY.md)** · **[Discord](https://discord.gg/lxvelabs)**
+
+</div>
+
+---
+
+Cybersecurity, wireless, and hardware-hacking projects — from ESP32 tools to LoRa mesh to surveillance detection. Each one has its own folder with the research, a step-by-step build guide, and links to the parts I actually used. The flagship is a 14-device Pelican 1300 cyberdeck (Project 14) that folds the integrable projects into one field-portable rig.
+
+It's a hobby-driven, self-taught portfolio. Everything here is documentation, research, and build notes — not production software.
+
+> ⚠️ **Lawful, authorized use only.** These are personal security-research and hardware projects shared for education. Use any tool, firmware, or technique referenced here only on systems and devices you own or are explicitly authorized to test. Full terms in the [Disclaimer](#disclaimer).
 
 <!-- STATUS-ROADMAP:START -->
-## Status & Roadmap
+## Status
 
-**Status:** Healthy public documentation/research portfolio — 19 projects plus the Project 14 cyberdeck, MIT-licensed, default branch `main`. No broken builds or crash-level defects; the focus is keeping the research and build notes accurate.
+Healthy public docs/research portfolio — 19 documented projects, the flagship being the 14-device Pelican 1300 cyberdeck (Project 14). MIT-licensed, default branch `main`. Nothing here is a shipped binary; the work is keeping the research and build notes accurate as hardware arrives and gets assembled.
 
-**Shipped software:**
-- **cyber-controller v1.2.1** (latest release) — all-in-one controller/flasher/logger/pentest with a cyberdeck GUI. Now ships a Software-OS flashing tab (flash verified Kali/Tails/Arch to USB, auto-resolved latest version with an offline bundled fallback, SHA-256 + OpenPGP verified); a Wardriving tab (GPS-tagged Wi-Fi → WiGLE CSV, lawful and owner-authorized only); in-app Access-Gate setup (Settings → Access Gate: set admin password / physical USB key / policy from the GUI, salted-scrypt + encrypted vault); and a How-To tab. The prior Windows one-click `.exe` startup crash is fixed and verified.
-- **universal-flasher v1.4.0** (latest release) — focused flasher only (no controller/logger/wardriving). Now flashes operating systems (Kali/Tails/Arch to USB) via `--list-os`/`--flash-os` with an auto-updating catalog plus offline fallback, alongside the existing ESP32 firmware flasher.
-- Both apps ship an auto-updating OS catalog kept current by a weekly CI job, and both work fully offline.
+**Software I build for the deck** (own repos, not vendored here — badges pull the live release so they never go stale):
 
-**In progress / known issues:**
-- Correcting an ESP32 board-variant note (Lonely Binary "Gold" boards are classic ESP32, not ESP32-S3) so build steps reference the hardware-verified chip.
-- Verifying the published downloads pages render working installer links end-to-end in a real browser.
+[![cyber-controller](https://img.shields.io/github/v/release/LxveAce/cyber-controller?style=flat-square&label=cyber-controller&color=7c3aed)](https://github.com/LxveAce/cyber-controller)
+[![universal-flasher](https://img.shields.io/github/v/release/LxveAce/universal-flasher?style=flat-square&label=universal-flasher&color=7c3aed)](https://github.com/LxveAce/universal-flasher)
+[![headless-marauder-gui](https://img.shields.io/github/v/release/LxveAce/headless-marauder-gui?style=flat-square&label=headless-marauder-gui&color=7c3aed)](https://github.com/LxveAce/headless-marauder-gui)
 
-**Roadmap:**
-- Repoint the cyberdeck planning docs (`UNIVERSAL-FLASHER.md`, `FIRMWARE-REFERENCE.md`) to the shipped Cyber Controller v1.2.1 / universal-flasher v1.4.0 lineage so they inform rather than duplicate it.
-- Add the missing `integrations/17-oui-spy` build guide (or document that OUI-Spy is folded into 18-halehound).
-- Bump the embedded marauder README to the current upstream release and link readers to the maintained repo's Releases.
-- Add lightweight CI (`python -m py_compile`) to guard the one vendored code snapshot.
+- **[Cyber Controller](https://github.com/LxveAce/cyber-controller)** — the flagship. Flash, control, and coordinate ESP32 security firmware from one screen.
+- **[universal-flasher](https://github.com/LxveAce/universal-flasher)** — standalone firmware + OS flasher (ESP32 firmware, and Kali/Tails/Arch to USB). No controller or logger.
+- **[headless-marauder-gui](https://github.com/LxveAce/headless-marauder-gui)** — standalone ESP32 Marauder controller and multi-firmware flasher.
+
+**Still open:**
+- Bump the vendored Marauder GUI snapshot to the current upstream release and point readers at its Releases page.
+- Add a lightweight CI check (`python -m py_compile`) to guard the one vendored code snapshot.
+- Build out the projects still marked *Ready to Build* as the remaining parts land.
 <!-- STATUS-ROADMAP:END -->
 
 ---
@@ -111,13 +127,15 @@ Every project falls into one of three categories relative to the [Cyberdeck buil
 |--------|---------|
 | **Built** | Assembled, flashed, and working |
 | Ready to Build | Have all or most parts needed |
-| Ready to Start | Software-only, can begin immediately |
 | Ready to Use | Web tool, no hardware needed |
+| Evaluating | Comparing options before committing to hardware |
+| Brainstorm | Design/planning stage, not yet parts-listed |
 | Troubleshooting | Built but has issues to resolve |
 | In Transit | Hardware ordered, awaiting delivery |
 | Blocked (ARM) | Hardware incompatibility preventing progress |
 | Need Hardware | Missing key component(s) |
 | Not Yet Purchased | Primary hardware not yet bought |
+| Reference only | Cataloged for reference; not built or operated |
 
 ---
 
@@ -125,7 +143,7 @@ Every project falls into one of three categories relative to the [Cyberdeck buil
 
 Full inventory of all purchased hardware with datasheets, drivers, and setup guides: **[INVENTORY.md](INVENTORY.md)**
 
-### What I Have (curated core build hardware, ~$1,250-$1,450; see [INVENTORY.md](INVENTORY.md) for the full spend)
+### What I Have (core build hardware — see [INVENTORY.md](INVENTORY.md) for the full itemized spend, ~$1,900–$2,200)
 
 **Compute:**
 - Raspberry Pi 5 8GB Starter Kit (CanaKit, 128GB SD)
@@ -369,9 +387,12 @@ Security vulnerabilities or harmful/misleading guidance can be reported per the 
 
 ---
 
-## Connect
+## 📫 Connect
 
-- **Discord:** [discord.gg/lxvelabs](https://discord.gg/lxvelabs) -- questions, help, or to talk through this project
-- **GitHub:** [@LxveAce](https://github.com/LxveAce)
-- **Email:** LxveLabs@proton.me (business) · lxveace@proton.me (direct)
-- **Website:** [lxvelabs.com](https://lxvelabs.com) · personal: [lxveace.com](https://lxveace.com)
+**Discord:** [discord.gg/lxvelabs](https://discord.gg/lxvelabs) · **GitHub:** [@LxveAce](https://github.com/LxveAce) · **Email:** LxveLabs@proton.me (business) · lxveace@proton.me (direct) · **Sites:** [lxvelabs.com](https://lxvelabs.com) · [lxveace.com](https://lxveace.com)
+
+---
+
+*Built by LxveAce · a LxveLabs project*
+
+Hardware supported by [PCBWay](https://www.pcbway.com) — LxveLabs is developing a board in collaboration with PCBWay.
