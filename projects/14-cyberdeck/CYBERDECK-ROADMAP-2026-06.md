@@ -21,7 +21,7 @@ Status legend: ✅ have it · 🟡 partial / verify qty · ⏳ still shipping ·
 - ✅ ESP-WROOM-32 dev boards (multipack) · ✅ 3-pack **Lonely Binary ESP32 Gold** · ✅ 5-pack ESP32 (CP2102, ext. antenna) · ✅ KEDIKU 5-pack ESP32+OLED
 - ✅ 3-pack **Lonely Binary ESP32-S2 mini** · ✅ **LILYGO T-Display-S3** · ✅ ELEGOO ESP32 480×480 touch · ✅ **ESP32-C5** (dual-band WiFi-6)
 - ✅ **3× BW16 / RTL8720DB** (DC Buying) · ✅ **Heltec LoRa V3** (Meshtastic) + Heltec V4 case
-- ✅ **Elecrow Emensta PCBs** (order #301544): ESP32-RF, ESP32-RF_Ebyte, **WiFiX DIY-PCB**, **C3Mini-RF**
+- ✅ **Elecrow Emensta PCBs**: ESP32-RF, ESP32-RF_Ebyte, **WiFiX DIY-PCB**, **C3Mini-RF**
 
 ### Radios / sensors
 - ✅ **nRF24L01+ modules — plenty** (HiLetGo + Hosyond 6-pack w/ antenna + Elecrow) → covers BlueJammer's "up to 4"

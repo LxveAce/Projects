@@ -148,7 +148,7 @@ I bought these parts from Amazon and specialty PCB shops. Each category includes
 
 ---
 
-## Custom DIY PCBs (Order #301544)
+## Custom DIY PCBs
 
 | # | Product | SKU | Price | Notes |
 |---|---------|-----|-------|-------|
