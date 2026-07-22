@@ -9,6 +9,16 @@
 # Run from inside a git clone:   ./install.sh
 set -euo pipefail
 
+# This folder is a STALE v1.0.0 snapshot kept for the cyberdeck build log; running it installs outdated
+# code. Print a loud pointer to the maintained app before doing any work, so a direct run isn't a silent
+# footgun (the README already tells you to clone the real repo instead).
+echo "============================================================"
+echo "  NOTE: this installs an ARCHIVED v1.0.0 snapshot kept for the"
+echo "  cyberdeck build log. For real use, get the current Headless"
+echo "  Marauder GUI from its maintained repo instead:"
+echo "    https://github.com/LxveAce/headless-marauder-gui/releases/latest"
+echo "============================================================"
+
 APP="headless-marauder"
 NAME="Headless Marauder"
 HERE="$(cd "$(dirname "$0")" && pwd)"
