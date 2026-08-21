@@ -2,7 +2,7 @@
 
 I bought these parts from Amazon and specialty PCB shops. Each category includes links to manufacturer pages, datasheets and setup guides where available.
 
-**Estimated Total Spend: ~$2,200 - $2,500**
+**Estimated Total Spend: ~$2,850 - $3,200**
 
 ---
 
@@ -174,7 +174,7 @@ I bought these parts from Amazon and specialty PCB shops. Each category includes
 
 ## New arrivals (2026-08-21 order ingest)
 
-Latest batch from the Amazon order history. Field-relevant gear only — content/camera and power-bank purchases in the same batch are tracked separately, not in the security-hardware inventory.
+Latest batch from the Amazon order history — including the content-creation and hardware-repair gear the owner uses (rows 15–17 reclassified included 2026-08-21).
 
 | # | Product | ASIN | Price | Category | Use |
 |---|---------|------|-------|----------|-----|
@@ -192,6 +192,9 @@ Latest batch from the Amazon order history. Field-relevant gear only — content
 | 12 | WAGO 221 Lever Nuts (28pc, compact splicing) | [B0CJ5QF3VX](https://amazon.com/dp/B0CJ5QF3VX) | ~$21 | Tools & Supplies | Solderless wire splicing |
 | 13 | haisstronica Crimping Tool (AWG 26–10, HS-8327) | [B0873Y19T7](https://amazon.com/dp/B0873Y19T7) | ~$20 | Tools & Supplies | Heat-shrink connector crimping |
 | 14 | Poyiccot USB-C Splitter Cables ×2 SKUs (6-in-1) | [B0CF55VHHY](https://amazon.com/dp/B0CF55VHHY) / [B0CF54T6GG](https://amazon.com/dp/B0CF54T6GG) | ~$10 / $13 | Cables | Multi-device USB-C field connections |
+| 15 | LET'S RESIN UV Resin Kit with Light (30g, fast-cure) | [B0BJ65T85R](https://amazon.com/dp/B0BJ65T85R) | ~$13 | Tools & Supplies | Hardware repair / enclosure work |
+| 16 | DJI Osmo Pocket 3 Creator Combo (1" CMOS, 4K/120) + Osmo tripod | [B0CG19FGQ5](https://amazon.com/dp/B0CG19FGQ5) / [B0DYVFT2CD](https://amazon.com/dp/B0DYVFT2CD) | ~$549 / $20 | Content creation | Video capture for content / YouTube |
+| 17 | CUKTECH 15 Air Power Bank (15,000mAh, 65W) — **broken** | [B0FNQK3VHZ](https://amazon.com/dp/B0FNQK3VHZ) | ~$80 | Power & Battery | Owned; currently non-functional |
 
 > The RTL-SDR is the kit's first SDR (receive-only). The Flipper Zero items (2–4) extend sub-GHz range on the owner's own Flipper; transmit is that device's gated function under authorized use. No new ESP32/CYD flash targets in this batch.
 
