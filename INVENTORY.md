@@ -2,7 +2,7 @@
 
 All items purchased via Amazon and specialty PCB shops. Organized by category with links to manufacturer pages, datasheets, and setup guides where available.
 
-**Estimated Total Spend: ~$1,900 - $2,200**
+**Estimated Total Spend: ~$2,200 - $2,500**
 
 ---
 
@@ -169,6 +169,31 @@ All items purchased via Amazon and specialty PCB shops. Organized by category wi
 | 2 | Meshnology Heltec V4 Case (antenna + charging cutouts) | [B0G2LQXSGY](https://amazon.com/dp/B0G2LQXSGY) | ~$8-12 | [Meshnology](https://meshnology.com/) | Meshtastic node |
 | 3 | UGREEN Micro USB OTG Cable (Micro-B to USB-A female) | [B00LN3LQKQ](https://amazon.com/dp/B00LN3LQKQ) | ~$3-5 | [UGREEN](https://www.ugreen.com/) | **RaspyJack (Project 19)** — USB host mode |
 | 4 | Orbic Speed RC400L (carrier unlocked, 4G LTE mobile hotspot) | [B0F45RXZCW](https://amazon.com/dp/B0F45RXZCW) | ~$75 | [Orbic](https://www.orbic.us/) | **RayHunter (Project 05)** — IMSI catcher detection |
+
+---
+
+## New arrivals (2026-08-21 order ingest)
+
+Latest batch from the Amazon order history. Field-relevant gear only — content/camera and power-bank purchases in the same batch are tracked separately, not in the security-hardware inventory.
+
+| # | Product | ASIN | Price | Category | Use |
+|---|---------|------|-------|----------|-----|
+| 1 | RTL-SDR Blog V4 (RTL2832U/R828D, 1PPM TCXO, HF bias-tee, dipole kit) | [B0CD7558GT](https://amazon.com/dp/B0CD7558GT) | ~$60 | SDR / Radio | Wardriving/recon, ADS-B, sub-GHz survey, signal ID (RX only) |
+| 2 | PINGEQUA 2-in-1 Expansion Module for Flipper Zero (GPIO dev board) | [B0HB4L8V9X](https://amazon.com/dp/B0HB4L8V9X) | ~$38 | Flipper Zero | GPIO / module expansion |
+| 3 | CC1101 Devboard for Flipper Zero ×3 (sub-GHz GPIO, external SMA) | [B0HC6SRD6P](https://amazon.com/dp/B0HC6SRD6P) | ~$30 | Flipper Zero / SubGHz | Extended-range sub-GHz (CC1101) |
+| 4 | Flipper Zero External CC1101 Antenna (sub-GHz SMA whip) | [B0CRHF8FMB](https://amazon.com/dp/B0CRHF8FMB) | ~$30 | Flipper Zero / SubGHz | Range antenna for the CC1101 board |
+| 5 | Hosyond 0.96" OLED 5-Pack (SSD1306, I2C, 128×64) | [B09C5K91H7](https://amazon.com/dp/B09C5K91H7) | ~$15 | Displays | ESP32 / DIY status displays (distinct from the 1.3" SH1106 set) |
+| 6 | Bingfu Dual-Band WiFi Antenna 9dBi 4-Pack (2.4/5/5.8GHz, RP-SMA) | [B07PFLXV2L](https://amazon.com/dp/B07PFLXV2L) | ~$12 | Networking & Antennas | ESP32 / dual-band Wi-Fi range |
+| 7 | HiLetgo U.FL to SMA-Female Pigtail ×3 (5pc, 15cm) | [B01HXU1PKS](https://amazon.com/dp/B01HXU1PKS) | ~$8/ea | Networking & Antennas | U.FL ESP32 → external SMA antenna |
+| 8 | BOJACK Resistor Kit (1000pc, 25 values, 1Ω–1MΩ) | [B08FHPKF9V](https://amazon.com/dp/B08FHPKF9V) | ~$14 | Components | Bench stock |
+| 9 | EGSCST Slide-Switch Assortment (150pc, 2/3/4-pin) | [B0F9XFPWZC](https://amazon.com/dp/B0F9XFPWZC) | ~$14 | Components | Bench stock |
+| 10 | Twippo Heat-Shrink Tubing Kit (355pc, waterproof) | [B0D2PRQKWL](https://amazon.com/dp/B0D2PRQKWL) | ~$20 | Tools & Supplies | Wire insulation |
+| 11 | TICONN Heat-Shrink Wire Connectors (120pc) | [B086Z2Y1D6](https://amazon.com/dp/B086Z2Y1D6) | ~$10 | Tools & Supplies | Waterproof crimp terminals |
+| 12 | WAGO 221 Lever Nuts (28pc, compact splicing) | [B0CJ5QF3VX](https://amazon.com/dp/B0CJ5QF3VX) | ~$21 | Tools & Supplies | Solderless wire splicing |
+| 13 | haisstronica Crimping Tool (AWG 26–10, HS-8327) | [B0873Y19T7](https://amazon.com/dp/B0873Y19T7) | ~$20 | Tools & Supplies | Heat-shrink connector crimping |
+| 14 | Poyiccot USB-C Splitter Cables ×2 SKUs (6-in-1) | [B0CF55VHHY](https://amazon.com/dp/B0CF55VHHY) / [B0CF54T6GG](https://amazon.com/dp/B0CF54T6GG) | ~$10 / $13 | Cables | Multi-device USB-C field connections |
+
+> The RTL-SDR is the kit's first SDR (receive-only). The Flipper Zero items (2–4) extend sub-GHz range on the owner's own Flipper; transmit is that device's gated function under authorized use. No new ESP32/CYD flash targets in this batch.
 
 ---
 
