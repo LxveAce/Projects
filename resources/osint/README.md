@@ -46,6 +46,7 @@ CTI (Cyber Threat Intelligence) applies OSINT specifically to cybersecurity — 
 |------|-----|-------------|
 | OSINT Industries | https://www.osint.industries/ | Real-time lookup across 200+ platforms by email, phone, username, or crypto wallet |
 | Epieos | https://epieos.com/ | Reverse email and phone lookup; reveals linked Google accounts and reviews |
+| UserSearch | https://usersearch.com/ | Username, email and phone research across public sources and integrated premium data in one platform. Some username searches need no account; full access requires an account and premium data is paid |
 | Maigret | https://github.com/soxoj/maigret | Username enumeration across 2500+ sites; generates detailed reports |
 | WhatsMyName | https://whatsmyname.app/ | Username search across hundreds of platforms |
 | Holehe | https://github.com/megadose/holehe | Checks if an email is registered on 120+ sites without alerting the target |
