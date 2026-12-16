@@ -23,7 +23,7 @@
 
 ## 1. Overview and Use Cases
 
-Project N.O.M.A.D. is an open-source (Apache 2.0) offline server by [Crosstalk Solutions](https://github.com/Crosstalk-Solutions) that bundles knowledge bases, local AI, and educational content into a Docker stack you access through a browser. Download everything while you have internet, then run it fully disconnected. No cloud, no telemetry.
+[Crosstalk Solutions](https://github.com/Crosstalk-Solutions) publishes Project N.O.M.A.D. under Apache 2.0. The server runs reference libraries, local AI and educational materials in Docker. Download the content while you're online, then open it in your browser offline. The server needs no cloud service and sends no telemetry.
 
 **Repository stats (as of June 2026):** 29.1k GitHub stars, 2.9k forks, 69 releases (latest v1.32.1), 582 commits, Apache 2.0 license.
 

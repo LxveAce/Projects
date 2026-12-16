@@ -2,15 +2,9 @@
 
 > **Part of:** [Project 14 — The Cyberdeck](../README.md)
 
-This folder takes every project and hardware subsystem in the repo and re-frames it
-**specifically for the cyberdeck build**. Where the original project guides list *every*
-option, board, and firmware variant, the guides here document **only the choice that was
-made for the deck** — one path, the exact parts from the inventory, and the simple
-step-by-step needed to get that piece flashed, built, and wired into the full rig.
+I use the original project guides to compare boards and firmware. Here I keep one build sheet for each part of the deck, with the parts I picked from the inventory and the steps to flash, assemble and wire them.
 
-Each guide is also written so the subsystem **still works on its own**. Pull the board
-out of the deck and it runs standalone; the "Standalone Mode" section in every guide
-explains what changes.
+I also want each board to work outside the case. Check the "Standalone Mode" section in each guide for what changes when you pull it out.
 
 ---
 
@@ -19,17 +13,17 @@ explains what changes.
 | | Original project guide (`projects/NN-*/`) | Integration guide (here) |
 |---|---|---|
 | **Scope** | All options, boards, firmwares, background | The one choice made for the deck |
-| **Goal** | Understand the whole landscape | Get *this* piece running in the deck, fast |
+| **Goal** | Compare the options | Fit the part into the deck |
 | **Parts** | Many alternatives with prices | The exact items from [INVENTORY.md](../../../INVENTORY.md) |
 | **Audience** | Researching what to build | Building the deck right now |
 
-The originals are **untouched** — treat them as the reference library. These are the build sheets.
+The original guides stay separate so I can refer back to the other options.
 
 ---
 
 ## Project Integrations
 
-Each maps to a numbered project in the repo. Numbers match the source project folder.
+Each number matches its project folder.
 
 | # | Guide | Deck role | Board / device | Source |
 |---|-------|-----------|----------------|--------|
@@ -54,7 +48,7 @@ Each maps to a numbered project in the repo. Numbers match the source project fo
 
 ## Hardware Part Guides
 
-The "separate parts" of the deck — the chassis-level subsystems that tie the boards together.
+These parts are shared across the deck.
 
 | Guide | What it covers |
 |-------|----------------|
@@ -125,4 +119,4 @@ All ESP32 serial links run at **115200 baud** over USB to the Pi 5.
 
 ---
 
-*Living document — keep this index in sync as guides are added or assignments change.*
+Update the index when a guide or board assignment changes.

@@ -30,7 +30,7 @@
 
 ### What Is a Cyberdeck?
 
-A cyberdeck is a custom-built, self-contained portable computer -- typically housed in a ruggedized case (Pelican, Apache, ammo can, or 3D-printed chassis) -- designed to be a grab-and-go workstation for a specific purpose. In this case: **wireless security research, surveillance detection, and mesh communications.**
+A cyberdeck is a portable computer you build for a particular job. The whole workstation fits in a rugged case, usually a Pelican, an Apache, an ammo can or a 3D-printed chassis. I want to use mine for wireless security research, surveillance detection and mesh communications.
 
 ### Design Philosophy
 
@@ -158,7 +158,7 @@ Internal dims: 10.5" x 7.5" x 4.0"
 **Budget Pelican clone.** Similar protection, slightly larger footprint, much cheaper.
 
 **Pros:** $20-25, widely available, good enough protection.
-**Cons:** Less robust latches, no pressure valve, not truly IP67.
+**Cons:** Weaker latches, no pressure valve, not truly IP67.
 
 ### Option D: Pelican 1400 Case (Large Build)
 

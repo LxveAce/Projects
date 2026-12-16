@@ -2,7 +2,7 @@
 
 The Raspberry Pi 5 (8GB) coordinates the nodes. Each board runs one firmware image at a time, chosen for the job it handles best. The Pi 5 routes data between them. Reliability and service life come first. Lawful use only. No operational jammer.
 
-This supersedes the 2026-06-07 wiring table in `integrations/README.md` in three ways the old plan got wrong or couldn't see yet:
+This plan supersedes the 2026-06-07 wiring table in `integrations/README.md` to account for three changes.
 - The 2× **Waveshare ESP32-C5** are now confirmed-real **dual-band 5GHz** nodes (Marauder/Bruce/GhostESP all flash and run on them) — they are the 5GHz backbone, not a "maybe."
 - The 3× **BW16 (RTL8720DN)** you validated on **Vampire Deauther** are the **only** hardware in the fleet that does *5GHz active deauth* — a capability the C5 Marauder build does not match yet.
 - The 3× **ESP32-S2U** unlock **native-USB BadUSB** (SuperWiFiDuck) — a keystroke-injection capability nothing else in the fleet has — and the **T-Display-S3** is the correct home for **Flock-You/OUI-Spy** (the WiFi-promiscuous ALPR catch needs an S3, not a classic ESP32).

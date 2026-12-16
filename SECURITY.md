@@ -2,12 +2,10 @@
 
 ## Supported versions
 
-Only the latest commit on the default branch is supported.
+I support the latest commit on the default branch.
 
-## Reporting a vulnerability
+## Report a vulnerability
 
-**Please do not open a public GitHub issue for security vulnerabilities.**
+**Keep security reports out of public issues.** Email **lxveace@proton.me** with what went wrong, how to reproduce it and who it could affect. I'll acknowledge your report within 72 hours.
 
-Report security issues by emailing **lxveace@proton.me** directly. Include a description of the issue, steps to reproduce, and potential impact. You can expect an acknowledgment within 72 hours.
-
-This repository contains documentation, guides, and reference material for personal security-research and hardware projects. It does not ship production software or libraries, so most security reports will relate to misleading/harmful guidance rather than exploitable code. All reports are taken seriously regardless.
+I publish personal hardware and security research here. Most reports will be about misleading or harmful instructions because I don't ship production software or libraries in this repo. I take those reports as seriously as bugs in code.

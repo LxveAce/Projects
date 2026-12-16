@@ -120,8 +120,7 @@ Two plates, both from the one 3 mm sheet:
 
 ## Cyberdeck Compatibility Notes
 
-This guide *produces the holes and plates the other part guides consume.* It owns the chassis;
-they own what goes in it.
+I mark out the holes and mounting plates here. The other guides cover the parts that fit them.
 
 - **[Antennas](../antennas/):** claims the **5× SMA bulkhead** holes drilled here; routes each
   ESP32's U.FL pigtail to its bulkhead. Bulkhead-to-radio assignments live in that guide.

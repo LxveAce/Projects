@@ -2,7 +2,7 @@
 
 This Raspberry Pi 5 build uses only the hardware on hand. Flash each module separately, test it on the bench and check it off before mounting it. Tracking down a dead board inside a sealed case is ten times harder.
 
-> **Scope note vs. the existing repo `BUILD-GUIDE.md`:** that document assumes some parts you don't currently have in working order (a live Pi Zero 2 W for RaspyJack, a VK-162 GPS, an Anker 347 specifically). This guide is rebuilt around the **fleet you actually own and the firmware you validated this session** (Marauder, Bruce, HaleHound, ESP32-DIV v1.1.0, GhostESP, BW16 Vampire Deauther, Meshtastic). Where this guide corrects the old one, it is called out inline. Treat this as the authoritative wiring/flash reference; fold the deltas back into the repo guide afterward.
+> **Which guide to use.** `BUILD-GUIDE.md` assumes I have working parts that aren't available for this build (a live Pi Zero 2 W for RaspyJack, a VK-162 GPS, an Anker 347 specifically). I based this guide on the boards I own and the firmware I tested (Marauder, Bruce, HaleHound, ESP32-DIV v1.1.0, GhostESP, BW16 Vampire Deauther, Meshtastic). Use this guide for wiring and flashing. I've marked the corrections inline so I can update the older guide later.
 
 **Legal:** WiFi deauth, BLE spoofing, IMSI-catcher work, IoT credential brute force, and Flock/ALPR detection are powerful. Only operate radios you are licensed/authorized to use, only attack networks/devices you own or have **written** authorization to test, and respect local RF law (deauth/jamming is illegal in many jurisdictions; the BW16 Vampire Deauther in particular can take down 5 GHz networks — bench-test it inside a Faraday bag or RF-quiet area).
 
@@ -10,7 +10,7 @@ This Raspberry Pi 5 build uses only the hardware on hand. Flash each module sepa
 
 ## 0. The Fleet → Role Map (what each owned part becomes)
 
-This is the master assignment. Everything below references it. Spares stay on the shelf.
+I use these assignments throughout the build. Spares stay on the shelf.
 
 | Owned part | Qty | Deck role | Firmware (validated) | RF out | IO |
 |---|---|---|---|---|---|

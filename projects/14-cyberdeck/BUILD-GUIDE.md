@@ -1,4 +1,4 @@
-# Cyberdeck Build Guide -- Complete Step-by-Step
+# Cyberdeck build guide
 
 > **Project:** [14 -- The Cyberdeck](README.md)
 > **Case:** Pelican 1300 NF (No Foam)
@@ -9,8 +9,7 @@
 > **Battery:** Anker 347 25,600mAh USB-C PD
 > **OS:** Kali Linux (Pi 5 ARM)
 
-This guide covers the full build from raw components to a sealed, tested cyberdeck. It is
-split into two major parts:
+I split the build into bench tests and final assembly. By the end, the deck should be sealed and tested.
 
 - **Part 1** -- flash, configure, and bench-test every individual component before it goes
   into the case. Nothing gets mounted until it is proven working on a desk.

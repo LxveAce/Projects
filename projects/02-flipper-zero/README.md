@@ -23,7 +23,7 @@
 
 ### What Is Flipper Zero?
 
-Flipper Zero is a portable, open-source multi-tool designed for interaction with access control systems, radio protocols, hardware, and digital interfaces. Created by Alex Kulagin and Pavel Zhovner in 2019, it launched via Kickstarter in August 2020, raising $4.8 million. The device features a pixel-art dolphin virtual pet that evolves as you use the device's features -- the more you explore, the happier your dolphin becomes.
+Alex Kulagin and Pavel Zhovner created Flipper Zero in 2019. Their August 2020 Kickstarter raised $4.8 million. It's a portable, open-source tool for working with access control systems, radio protocols, hardware and digital interfaces. There's also a virtual pet on the screen. The more you use the device, the happier the little pixel-art dolphin gets.
 
 The firmware runs on FreeRTOS, written primarily in C/C++, with the architecture split into FuriCore (scheduler/multithreading), FuriHal (hardware abstraction), and modular services/applications. The hardware design is open-source under GPL (schematics published; PCB layouts remain proprietary).
 
@@ -247,7 +247,7 @@ Xtreme firmware ceased development on November 19, 2024. The same core developer
   - Boot lock + reset on failed PIN attempts
   - RGB backlight modes including rainbow customization
   - Device spoofing (name, MAC, serial)
-  - Momentum Settings app for comprehensive configuration
+  - Configure Momentum in the Momentum Settings app
   - 183+ preinstalled external apps
 - **Current stable:** mntm-012 (December 31, 2025), with frequent dev builds (latest June 2, 2026)
 - **Install:** momentum-fw.dev/update (web-based updater)

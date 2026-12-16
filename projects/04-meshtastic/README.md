@@ -25,7 +25,7 @@
 
 ### What is Meshtastic?
 
-Meshtastic is an open-source mesh networking platform that runs on cheap LoRa radios. It does text messaging, GPS sharing, and telemetry over peer-to-peer radio links — no cell towers, no WiFi, no internet needed.
+Meshtastic is open-source software for cheap LoRa radios. The radios pass messages, GPS positions and telemetry directly to each other over a mesh. They work without cell service, WiFi or an internet connection.
 
 ### How Mesh Networking Works
 
@@ -649,7 +649,7 @@ nRF52840 boards are significantly more power-efficient and are the strong choice
 
 ### Integration with Project Nomad
 
-For a "Project Nomad" concept (mobile, off-grid, autonomous communication and computing), Meshtastic serves as the **communications backbone**:
+For a portable, self-contained Project Nomad setup, I'd use Meshtastic to keep the computers in touch off grid.
 
 - **Vehicle/mobile nodes**: T-Beam S3 or similar with external antenna mounted on vehicle roof for maximum range while mobile
 - **Base camp node**: Solar-powered nRF52840 node with high-gain antenna deployed at a fixed location

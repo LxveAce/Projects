@@ -23,8 +23,8 @@
 > over the 800x480 touch layout (Leaflet maps, Chart.js, command buttons back to the ESP32s);
 > lightweight — no Electron bloat. **Grafana+InfluxDB and tmux split-panes are NOT chosen.**
 
-> **Honest status:** the dashboard is *designed, not yet coded*. This guide gives the install,
-> the scaffold, and the exact serial/REST protocol reference so it can be built start-to-finish.
+> I've designed the dashboard but haven't written it yet. These notes cover installation,
+> the starter code and the serial and REST protocols it needs.
 
 ---
 

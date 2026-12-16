@@ -2,9 +2,7 @@
 
 # Security & Hardware Projects
 
-### A self-taught cyberdeck and wireless-security build log
-
-My notes on 19 projects, including a 14-device cyberdeck in a Pelican 1300 case.
+I'm teaching myself wireless security and hardware as I go. These are my notes on 19 projects, including a 14-device cyberdeck I'm planning around a Pelican 1300 case.
 
 [![License](https://img.shields.io/github/license/LxveAce/Projects?style=for-the-badge&color=7c3aed)](LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/LxveAce/Projects?style=for-the-badge&color=7c3aed)](https://github.com/LxveAce/Projects/commits/main)
@@ -16,16 +14,14 @@ My notes on 19 projects, including a 14-device cyberdeck in a Pelican 1300 case.
 
 ---
 
-Each folder has my research, a step-by-step guide and links to the parts I used. The projects cover ESP32 tools, LoRa mesh and surveillance detection. I’m combining the ones that fit into a portable 14-device Pelican 1300 cyberdeck (Project 14).
-
-I’m teaching myself as I go. These are hobby projects and build notes. I don’t ship production software here.
+I keep my research, build steps and parts links together in each project folder. Project 14 is where I'm working out which ESP32 tools, LoRa mesh radios and surveillance detectors will fit in the case.
 
 > ⚠️ **Lawful, authorized use only.** These are personal security-research and hardware projects shared for education. Use any tool, firmware, or technique referenced here only on systems and devices you own or are explicitly authorized to test. Full terms in the [Disclaimer](#disclaimer).
 
 <!-- STATUS-ROADMAP:START -->
 ## Status
 
-I update these 19 project logs as parts arrive for the 14-device Pelican 1300 cyberdeck (Project 14). This public repository uses the MIT license. The default branch is `main`. There are no release binaries here.
+I update the build logs on `main`, the default branch, as parts arrive. This public repo is for my hobby projects. You won't find release binaries here.
 
 I keep the deck software in separate repositories. The badges show their current releases.
 
@@ -71,11 +67,11 @@ I keep the deck software in separate repositories. The badges show their current
 
 ---
 
-## Cyberdeck Classification
+## What fits in the case
 
-Every project falls into one of three categories relative to the [Cyberdeck build](projects/14-cyberdeck/) (Pelican 1300, 14 devices, 7 SMA bulkheads, 12 switches):
+I've planned the [cyberdeck](projects/14-cyberdeck/) around 14 devices, 7 SMA bulkheads and 12 switches in the Pelican 1300. Some projects need their own case or stay on the software side.
 
-### Deck-Integrated (Board Mounted Inside)
+### Boards mounted inside
 
 | Project | Board | Role | Antenna |
 |---------|-------|------|---------|
@@ -92,7 +88,7 @@ Every project falls into one of three categories relative to the [Cyberdeck buil
 | 07 Kismet | PAU0F + RT5370 | WiFi 6E wardriving | SMA 7 (tri-band) |
 | Shared | VK-162 GPS | GPS for all tools via gpsd | Internal |
 
-### Standalone (Separate Portable Device)
+### Devices I can carry separately
 
 | Project | Why | Hardware |
 |---------|-----|----------|
@@ -102,7 +98,7 @@ Every project falls into one of three categories relative to the [Cyberdeck buil
 | 11 NyanBOX | Pre-built sealed unit | NyanBOX kit ($220) |
 | 12 USB Rubber Ducky | USB stick, physical access | Hak5 Ducky / DIY ESP32-S2 |
 
-### Companion / Tool (Software or Reference)
+### Software and reference projects
 
 | Project | Role |
 |---------|------|
@@ -141,9 +137,11 @@ Every project falls into one of three categories relative to the [Cyberdeck buil
 
 ## Hardware Inventory
 
-Full inventory of all purchased hardware with datasheets, drivers, and setup guides: **[INVENTORY.md](INVENTORY.md)**
+I keep the [full parts list](INVENTORY.md) with the datasheets, drivers and setup guides.
 
-### What I Have (core build hardware — see [INVENTORY.md](INVENTORY.md) for the full itemized spend, ~$1,900–$2,200)
+### Core hardware I have
+
+My estimate is ~$1,900–$2,200. See [INVENTORY.md](INVENTORY.md) for the itemized costs.
 
 **Compute:**
 - Raspberry Pi 5 8GB Starter Kit (CanaKit, 128GB SD)
@@ -240,7 +238,7 @@ Both Waveshare ESP32-C5 boards are ready to flash with Marauder C5 firmware for 
 
 ---
 
-## Projects Needing Troubleshooting
+## Where I'm stuck
 
 ### Pwnagotchi -- Not Booting
 - **Issue:** Display blank, not broadcasting on 2.4GHz (Marauder's sniffpwn detected nothing)
@@ -249,16 +247,13 @@ Both Waveshare ESP32-C5 boards are ready to flash with Marauder C5 firmware for 
 - **Next Step:** Connect to PC via USB RNDIS, check if Pi responds to SSH at 10.0.0.2
 - **Full debug plan:** [cyberdeck integration guide](projects/14-cyberdeck/integrations/03-pwnagotchi/)
 
-### Meshtastic -- Node Not Detected via USB
-- **Issue:** Computer doesn't detect node when plugged in
-- **Likely Cause:** USB driver issue (CH340/CP2102) or charge-only cable
-- **Action Items:** Install correct USB-serial driver, try a different USB cable, check Device Manager
-- **Full troubleshooting guide:** [projects/04-meshtastic/](projects/04-meshtastic/)
+### My computer doesn't see the Meshtastic node
 
-### Project Nomad -- ARM Incompatibility
-- **Issue:** Pi 5 (ARM) not supported; requires x64 architecture
-- **Options:** Use LattePanda Delta 3 (x64), try QEMU/box64 emulation, or fork for ARM
-- **Full analysis:** [projects/09-project-nomad/](projects/09-project-nomad/)
+I suspect the CH340/CP2102 driver or a charge-only cable. I'll try another USB cable, install the right USB-serial driver and check Device Manager. I've kept the [Meshtastic troubleshooting notes](projects/04-meshtastic/) together.
+
+### Project Nomad needs x64
+
+The Pi 5 uses ARM. I'm weighing a LattePanda Delta 3 against QEMU/box64 emulation or an ARM fork. See [my comparison](projects/09-project-nomad/).
 
 ---
 
@@ -323,7 +318,7 @@ Both Waveshare ESP32-C5 boards are ready to flash with Marauder C5 firmware for 
 
 ---
 
-## Project Ecosystem Map
+## How the projects fit together
 
 ```
                          ┌──────────────────────────┐
@@ -360,9 +355,7 @@ Both Waveshare ESP32-C5 boards are ready to flash with Marauder C5 firmware for 
 
 ## Shared Hardware
 
-Many projects share the same ESP32 boards, Raspberry Pi units, WiFi adapters, and accessories. Before starting a new project, check the [INVENTORY.md](INVENTORY.md) to see what you already have that can be reused.
-
-**Key shared components:**
+I check [my inventory](INVENTORY.md) before each build. Some of the ESP32 boards, Pis, WiFi adapters and accessories show up on several parts lists.
 - **ESP32 boards** (Lonely Binary 3-pack, WROOM-32, AEDIKO breakouts) -> Marauder, BLE Detection, Flock Detection, Chasing Your Tail, OUI-Spy (WiFi-only modes)
 - **ESP32-C5 boards** (Waveshare 2-pack) -> **Dual-band Marauder (2.4+5GHz)**, dual-band scanning/wardriving, IoT Recon
 - **Raspberry Pi 5** -> Kismet, Project Nomad (if ARM solved), general server
@@ -375,7 +368,7 @@ Many projects share the same ESP32 boards, Raspberry Pi units, WiFi adapters, an
 
 ## License
 
-Released under the [MIT License](LICENSE). This repository is documentation, research, and build notes -- not production software or libraries.
+I publish these guides, research and build notes under the [MIT License](LICENSE). I don't ship production software or libraries here.
 
 ---
 

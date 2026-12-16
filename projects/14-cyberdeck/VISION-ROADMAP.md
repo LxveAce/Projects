@@ -1,14 +1,14 @@
 # Cyberdeck and Cyber Controller roadmap
 
-This roadmap separates plans from features that have shipped and been tested.
+I've marked which features have shipped and been tested and which ones I'm still planning.
 See `CYBERDECK-V2-ARCHITECTURE.md` for hardware, `BUILD-GUIDE-STEP-BY-STEP.md` for assembly
 and `FIRMWARE-DEVICE-SPECIALTIES.md` for firmware choices.
 
-Last updated: 2026-06-12 · Anchored to **Cyber Controller v1.1.0** (released).
+Roadmap dated 2026-06-12, based on the **Cyber Controller v1.1.0** release.
 
 ---
 
-## 1. North Star
+## 1. What I want to build
 
 **One operator, one screen, every radio.** A portable security-hardware deck where a heterogeneous
 fleet of cheap RF boards (ESP32 classic/S2/S3/C5/C6, Realtek BW16, Flipper, LoRa, Pi-class SBCs)
@@ -16,8 +16,7 @@ behaves like a single instrument. The operator expresses **intent** — *find AP
 sub-GHz*, *capture handshakes* — and the system fans that intent out to whatever hardware is plugged
 in, each running its strongest native firmware, with results converging into one shared picture.
 
-The software that makes this real is **Cyber Controller (CyberC)**; the body it lives in is the
-**cyberdeck**; the muscle is the **firmware fleet**. This doc is about how the three converge.
+I want **Cyber Controller (CyberC)** to coordinate the firmware running on each board in the **cyberdeck**.
 
 ---
 
@@ -128,5 +127,4 @@ and confirmations, not by crippling the hardware.
 
 ---
 
-*This is a living document. As horizons land, fold the result back into the architecture + build
-guide and bump the anchor version at the top.*
+As features ship, update the hardware plan, the build guide and the release number above.
