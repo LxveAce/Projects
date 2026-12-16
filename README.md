@@ -366,6 +366,35 @@ I check [my inventory](INVENTORY.md) before each build. Some of the ESP32 boards
 
 ---
 
+## Credits
+
+Thanks to Just Call Me Koko for [ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder/blob/master/LICENSE) (MIT). My [Headless Marauder GUI snapshot](projects/14-cyberdeck/integrations/01-esp32-marauder/headless-marauder-gui/) is version 1.0.0. Its [MIT license](projects/14-cyberdeck/integrations/01-esp32-marauder/headless-marauder-gui/LICENSE) credits LxveAce. The separate repository is archived.
+
+The snapshot uses Python and Tkinter from Guido van Rossum and the Python community ([PSF License](https://github.com/python/cpython/blob/3.12/LICENSE)). Chris Liechti's [pySerial](https://github.com/pyserial/pyserial/blob/master/LICENSE.txt) (BSD-3-Clause) handles serial I/O. The terminal interface uses Textual by Will McGugan and contributors (MIT), and the Qt interface uses [PyQt5](https://www.riverbankcomputing.com/software/pyqt/) by Riverbank Computing (GPLv3 or commercial terms). Firmware support uses esptool by Fredrik Ahlberg, Angus Gratton and Espressif Systems (GPLv2 or later).
+
+I also drew on the following projects for the guides. Each has its own terms.
+
+| Project | Who made it | License |
+|---|---|---|
+| Flipper Zero firmware | Flipper Devices and contributors | GPLv3 |
+| Pwnagotchi | [evilsocket](https://github.com/evilsocket/pwnagotchi/blob/master/LICENSE.md) and [jayofelony](https://github.com/jayofelony/pwnagotchi/blob/noai/LICENSE.md) (separate versions) | GPLv3 |
+| Meshtastic firmware | Meshtastic contributors | GPLv3 |
+| RayHunter | Electronic Frontier Foundation and contributors | GPLv3 |
+| Flock-You, OUI-Spy and OUI-Spy Unified Blue | colonelpanichacks | MIT |
+| [Kismet](https://github.com/kismetwireless/kismet/blob/master/LICENSE) | Kismet Wireless contributors | GPLv2 unless a file or directory says otherwise |
+| NimBLE-Arduino | h2zero and contributors | Apache 2.0 |
+| Project N.O.M.A.D. | Crosstalk Solutions and contributors | Apache 2.0 |
+| [Chasing Your Tail NG](https://github.com/ArgeliusLabs/Chasing-Your-Tail-NG/blob/main/LICENSE) | Matt Edmondson (@matt0177) | MIT |
+| [NyanBOX](https://github.com/jbohack/nyanBOX/blob/main/LICENSE) | jbohack and zr_crackiin, building on CiferTech's work | MIT |
+| ESP32-DIV | CiferTech | MIT |
+| BlueJammer-V2 | EmenstaNougat | All rights reserved per the [project notes](projects/16-bluejammer/) |
+| [HaleHound-CYD](https://github.com/JesseCHale/HaleHound-CYD/blob/main/LICENSE) | Jesse C. Hale, with original ESP32-DIV work by CiferTech | Hale's own terms, with the original MIT notice |
+| RaspyJack | 7h30th3r0n3 | MIT |
+| Ghost_ESP | Spooks | MIT |
+| Bruce | BruceDevices contributors | AGPLv3 |
+
+The notes also cite dagnazty's ESP Terminator, Hak5's USB Rubber Ducky collection and BushidoUK's CTI index. I couldn't verify a reuse license for these references.
+
 ## License
 
 I publish these guides, research and build notes under the [MIT License](LICENSE). I don't ship production software or libraries here.
