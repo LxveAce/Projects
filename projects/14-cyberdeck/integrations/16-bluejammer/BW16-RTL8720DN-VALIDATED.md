@@ -1,6 +1,6 @@
 # BW16 / RTL8720DN — Hardware-Validated (Vampire Deauther, dual-band, CyberC-flashable)
 
-Validation notes for the **EC Buying BW16-Kit (RTL8720DN ×3)** in inventory. I checked the hardware.
+Validation notes for the **EC Buying BW16-Kit (RTL8720DN ×3)** in inventory. I tested this kit on my bench.
 These notes supplement `README.md` (which currently notes "no BW16 board is needed" for
 5 GHz because Panda + Kismet on the Pi cover it — see "Role" below for why that can be revisited).
 

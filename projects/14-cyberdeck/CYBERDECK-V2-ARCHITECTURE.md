@@ -4,7 +4,7 @@ The Raspberry Pi 5 (8GB) coordinates the nodes. Each board runs one firmware ima
 
 This plan supersedes the 2026-06-07 wiring table in `integrations/README.md` to account for three changes.
 - The 2× **Waveshare ESP32-C5** are now confirmed-real **dual-band 5GHz** nodes (Marauder/Bruce/GhostESP all flash and run on them) — they are the 5GHz backbone, not a "maybe."
-- The 3× **BW16 (RTL8720DN)** you validated on **Vampire Deauther** are the **only** hardware in the fleet that does *5GHz active deauth* — a capability the C5 Marauder build does not match yet.
+- The 3× **BW16 (RTL8720DN)** I tested with **Vampire Deauther** are the **only** hardware in the fleet that does *5GHz active deauth* — a capability the C5 Marauder build does not match yet.
 - The 3× **ESP32-S2U** unlock **native-USB BadUSB** (SuperWiFiDuck) — a keystroke-injection capability nothing else in the fleet has — and the **T-Display-S3** is the correct home for **Flock-You/OUI-Spy** (the WiFi-promiscuous ALPR catch needs an S3, not a classic ESP32).
 
 ---
@@ -155,7 +155,7 @@ BW16 ×3: only 1–2 need external bulkheads; the others can run internal PCB-an
 8. **Heltec V4 case** (already owned per inventory) — confirm it fits V3; otherwise grab a V3 case for the detachable mesh node.
 
 **Tier 3 — nice-to-have / future**
-9. **CC1101 + NRF24 + PN532 wiring harness/perfboard** for CYD #2 HaleHound (you own the modules — just need clean breakout to the CYD pins).
+9. **CC1101 + NRF24 + PN532 wiring harness/perfboard** for CYD #2 HaleHound (I have the modules and still need a clean breakout to the CYD pins).
 10. **A second dual-band antenna or two** if you externalize more than one BW16.
 11. **Pelican 1300 + foam / DIN-rail / L-brackets** for the chassis build (no 3D printer).
 

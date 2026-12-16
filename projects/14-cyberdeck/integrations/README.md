@@ -67,7 +67,7 @@ These parts are shared across the deck.
 
 ## Wiring assignments
 
-I use this table to keep track of which connections I've assigned.
+Every guide uses these assignments so no two modules share a pin.
 
 | Board / device | Deck slot | Power | Antenna | Display |
 |----------------|-----------|-------|---------|---------|

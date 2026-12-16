@@ -192,7 +192,7 @@ esptool --chip esp32c5 --port /dev/ttyUSB0 --baud 921600 write_flash \
 - **C5 #2 = GhostESP** (passive dual-band scan / Wireshark stream): flash the C5 GhostESP build, confirm scan output. Pigtail → SMA #5, dual-band antenna.
 
 ### 3.5 BW16 node — Vampire Deauther (dual-band 2.4+5 GHz) ⚠ different toolchain
-The RTL8720DN is **not an ESP** — it does **not** use esptool. Flash with the **AmebaD image tool** (or the web flasher). You validated this firmware this session.
+The RTL8720DN is **not an ESP** — it does **not** use esptool. Flash with the **AmebaD image tool** (or the web flasher). I tested this firmware on my BW16.
 - **Use the 22-pin BW16 (the green-PCB 30-pin variant is known-bad)** ([BW16 troubleshooting](https://forum.amebaiot.com/t/resources-bw16-troubleshooting-guide/678)).
 - Easiest path: the **Vampire web flasher** (Chrome/Edge, WebSerial, auto-download mode) at [vampel.github.io](https://vampel.github.io/) — it handles the Ameba image map for you.
 - CLI path: `amebad_image_tool.exe COM_PORT` puts the chip in flash mode via RTS/DTR, loads the xmodem loader, erases from `0x08000000`, writes the image ([Ameba image tool notes](https://www.elektroda.com/news/news4130029.html)).
@@ -253,7 +253,7 @@ Flash Sky-Spy (PlatformIO `pio run -e esp32dev -t upload`) or use Marauder's Rem
 
 ## Phase 5 — Displays + IO (the parts you actually look at)
 
-**Goal:** mount and prove every screen. You own a deliberate mix; assign by role.
+**Goal:** mount and prove every screen. I chose different screens for different jobs.
 
 ### 5.1 7" Hosyond DSI → Pi 5 (primary)
 Lid-mounted via L-brackets/standoffs — **do not drill through the lid** (breaks the seal; use adhesive standoffs or partial-depth screws). Route the DSI FPC through the hinge gap, secure with **Kapton tape**, open/close the lid 10× to confirm the ribbon never pinches. This is the Kismet/dashboard console at 800×480.
@@ -262,7 +262,7 @@ Lid-mounted via L-brackets/standoffs — **do not drill through the lid** (break
 CYD #1 is the **touchscreen for Marauder** (Gold #1 does the RF; CYD shows the menu). Mount face-up. Already paired in §3.1.
 
 ### 5.3 CYD #2 → HaleHound (self-contained attack console)
-Flash **HaleHound** (you validated it): web flasher at the HaleHound site, or `esptool --chip esp32 --port … --baud 921600 write_flash 0x0 HaleHound-CYD-FULL.bin`. Insert a micro-SD for loot. Touch menu: IoT Recon, WiFi (deauth/evil-portal), BLE, SubGHz/NFC if modules attached.
+Flash **HaleHound** (tested on my board): web flasher at the HaleHound site, or `esptool --chip esp32 --port … --baud 921600 write_flash 0x0 HaleHound-CYD-FULL.bin`. Insert a micro-SD for loot. Touch menu: IoT Recon, WiFi (deauth/evil-portal), BLE, SubGHz/NFC if modules attached.
 - **PA module power (the §1.4 rule in practice):** if you add the **NRF24L01+PA+LNA** to CYD #2, power it from the **separate 5 V→3.3 V buck**, not the CYD 3.3 V rail; run only SPI/CE/CSN/IRQ to the ESP32; bulk-cap at the module. Route its 2.4 GHz duck to optional SMA #8. The CC1101 (SubGHz) → optional SMA #7 (swap 315/433/915 whips externally).
 
 ### 5.4 LILYGO T-Display-S3 → Bruce (handheld, leaves the deck)

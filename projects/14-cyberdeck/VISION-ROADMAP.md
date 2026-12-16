@@ -4,7 +4,7 @@ I've marked which features have shipped and been tested and which ones I'm still
 See `CYBERDECK-V2-ARCHITECTURE.md` for hardware, `BUILD-GUIDE-STEP-BY-STEP.md` for assembly
 and `FIRMWARE-DEVICE-SPECIALTIES.md` for firmware choices.
 
-Roadmap dated 2026-06-12, based on the **Cyber Controller v1.1.0** release.
+Roadmap dated 2026-06-12, based on the **Cyber Controller v1.1.0** release. The July 2 correction below came later.
 
 ---
 
@@ -101,15 +101,13 @@ and confirmations, not by crippling the hardware.
 
 ## 5. How I check changes
 
-1. **Reliability/lawfulness first.** Capabilities are retained but labeled; broadband jamming stays
-   excluded (47 U.S.C. §333 / FCC). Dangerous RF is framed as authorized-lab-only.
-2. **Security before features, features before polish.** v1.1.0 shipped the full audit *before* the
-   optimization pass landed — that order is deliberate and should hold.
-3. **Verify on hardware; double-check the data.** Versions/repos were re-checked against upstream
-   before being written down; firmware paths are validated on real boards before being claimed.
-4. **Small, tested, self-merged PRs.** Every change ships green with a regression test; the history
-   stays readable.
-5. I want to run all the tools on the deck reliably and keep the controls simple.
+I want the tools to run reliably on the deck and the controls to stay simple.
+Broadband jamming stays excluded (47 U.S.C. §333 / FCC). Dangerous RF work
+is limited to authorized labs. I label those features in the guides.
+
+I checked the versions and repositories against upstream and tested firmware
+paths on the boards before listing them as working. For v1.1.0, I finished
+the security audit before working on performance.
 
 ---
 

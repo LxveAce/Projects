@@ -141,7 +141,7 @@ I keep the [full parts list](INVENTORY.md) with the datasheets, drivers and setu
 
 ### Core hardware I have
 
-My estimate is ~$1,900–$2,200. See [INVENTORY.md](INVENTORY.md) for the itemized costs.
+My estimate here was ~$1,900–$2,200. [INVENTORY.md](INVENTORY.md) lists the purchases and puts the total at $2,850–$3,200. I haven't reconciled the two estimates.
 
 **Compute:**
 - Raspberry Pi 5 8GB Starter Kit (CanaKit, 128GB SD)
@@ -180,12 +180,13 @@ My estimate is ~$1,900–$2,200. See [INVENTORY.md](INVENTORY.md) for the itemiz
 
 ## What I still need
 
+I originally budgeted ~$20-30 used for the Orbic Speed RC400L. The inventory records a $74.89 purchase for RayHunter.
+
 | Item | For Project | Est. Price | Priority |
 |------|-----------|-----------|----------|
 | Flipper Zero | Flipper Zero | ~$170 | Medium |
 | ESP32 WiFi Board (Dual C5 Touch) | Flipper Zero | ~$30-50 | Low (need Flipper first) |
 | USB Rubber Ducky (Hak5) | Rubber Ducky | ~$80 | Low (can DIY) |
-| Orbic Speed RC400L | RayHunter | ~$20-30 used | Medium |
 | Lonely Binary ESP32 Gold (1 or 3-pack) | Cyberdeck Marauder (Gold #1 in use as standalone) | ~$12-36 | Medium |
 | Foldable USB Solar Panel (20-28W) | Cyberdeck (solar charging) | ~$40-70 | Medium |
 | GPS Module (USB or UART) | Kismet Wardriving | ~$15-25 | Medium |
@@ -390,7 +391,8 @@ I also drew on the following projects for the guides. Each has its own terms.
 | BlueJammer-V2 | EmenstaNougat | All rights reserved per the [project notes](projects/16-bluejammer/) |
 | [HaleHound-CYD](https://github.com/JesseCHale/HaleHound-CYD/blob/main/LICENSE) | Jesse C. Hale, with original ESP32-DIV work by CiferTech | Hale's own terms, with the original MIT notice |
 | RaspyJack | 7h30th3r0n3 | MIT |
-| Ghost_ESP | Spooks | MIT |
+| Ghost_ESP | Spooks (Spooks4576) | MIT |
+| GhostESP Revival | GhostESP-Revival | GPL-3.0 |
 | Bruce | BruceDevices contributors | AGPLv3 |
 
 The notes also cite dagnazty's ESP Terminator, Hak5's USB Rubber Ducky collection and BushidoUK's CTI index. I couldn't verify a reuse license for these references.
