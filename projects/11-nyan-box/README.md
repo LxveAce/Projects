@@ -476,13 +476,15 @@ Pre-built 2.4GHz wireless security toolkit -- arrives ready to use.
 
 ---
 
-## 12. Best-Fit Hardware from Your Inventory
+<a id="12-best-fit-hardware-from-your-inventory"></a>
+
+## 12. Parts from my inventory
 
 ### Status: In Transit -- Pre-Built Kit
 
-NyanBOX arrives as a self-contained unit. **No board from your inventory needs to be allocated.** The kit includes its own ESP32, antennas, and OLED display.
+The NyanBOX kit comes with its own ESP32, antennas and OLED display. I can keep my other boards for the rest of the build.
 
-### From Your Inventory (Optional Accessories)
+### Optional accessories I already have
 
 | Component | Use |
 |-----------|-----|

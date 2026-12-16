@@ -1,13 +1,13 @@
 # RayHunter (Cyberdeck Integration)
 
-> **Part of:** [Project 14 — The Cyberdeck](../../README.md) · **Integrations index:** [integrations/](../README.md)
-> **Full reference (all options):** [projects/05-rayhunter](../../../05-rayhunter/)
+> [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
+> See all the options in [projects/05-rayhunter](../../../05-rayhunter/)
 > **Deck role:** Stingray / IMSI-catcher detector (companion device)
 > **Status:** Need hardware (buy an Orbic RC400L, ~$20-30 used)
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -31,7 +31,7 @@
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - Orbic Speed **RC400L** hotspot (used/renewed, ~$20-30) — **not yet owned**, must buy
 - USB cable for flashing (data-capable) — used once, from your PC
@@ -44,7 +44,7 @@
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Acquire & flash (one-time, off the deck)
 
@@ -86,7 +86,7 @@
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **No USB/serial budget:** unlike the ESP32s, RayHunter consumes **no** Pi serial port
   and **no** powered-hub toggle. It only taps a USB charge port.
@@ -98,14 +98,14 @@
 - **RF footprint:** it transmits as a normal LTE hotspot (cellular + its WiFi AP). If you
   want true RF silence, power the Orbic off — there is no switch to gate it from the deck.
 
-## Standalone Mode
+## Standalone mode
 
 The Orbic is **always** standalone — that's the whole design. Pull it from the foam bay,
 pocket it, and it runs on its own battery for 18+ hours with no deck attached. The deck
 adds nothing to its function except a charge tap and a place to carry it. Check it the
 same way anywhere: join its WiFi, open `192.168.1.1:8080`.
 
-## Source / Upstream
+## Source / upstream
 
 - Upstream firmware: [EFForg/rayhunter](https://github.com/EFForg/rayhunter) (GPL-3.0)
 - Official docs: [efforg.github.io/rayhunter](https://efforg.github.io/rayhunter/)

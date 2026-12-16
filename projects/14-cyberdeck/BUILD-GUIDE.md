@@ -1126,9 +1126,9 @@ the deck as a pocket-carry companion because:
 
 # PART 2: Cyberdeck Assembly
 
-All components from Part 1 are now flashed, tested, and verified working individually.
-This part covers the physical build: drilling the case, mounting hardware, wiring
-everything together, integrating the software, and running acceptance tests.
+Before starting Part 2, check that every component from Part 1 has been flashed and works on its own.
+The work inside the case starts with drilling and mounting. Wiring, software integration
+and acceptance tests come next.
 
 **Required tools for Part 2:**
 - Cordless drill with step drill bit (4-20mm Unibit)

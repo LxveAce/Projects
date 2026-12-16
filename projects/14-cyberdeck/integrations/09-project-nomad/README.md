@@ -1,26 +1,22 @@
 # Project Nomad (Cyberdeck Integration)
 
-> **Part of:** [Project 14 — The Cyberdeck](../../README.md) · **Integrations index:** [integrations/](../README.md)
-> **Full reference (all options):** [projects/09-project-nomad](../../../09-project-nomad/)
+> [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
+> See all the options in [projects/09-project-nomad](../../../09-project-nomad/)
 > **Deck role:** Offline knowledge/AI/media server — **companion module, not on the Pi 5**
 > **Status:** BLOCKED — needs x64 hardware the deck does not yet have
 
 ---
 
-## The Blocker (read this first)
+## Why this needs another computer
 
-Project N.O.M.A.D. (Node for Offline Media, Archives, and Data) is **x86-64 only**. Its
-Docker images are published only for `linux/amd64`, and the installer assumes NVIDIA GPU
-passthrough — there is **no ARM path** in upstream. The deck's brain is a **Pi 5 (ARM64)**,
-so NOMAD **cannot run on the deck's Pi 5.** This is not a tuning problem; the containers
-will not pull on ARM.
-
-There is no honest "flash it and go" here. NOMAD joins the deck only once you add a
-**separate x64 single-board computer** as a companion module.
+Project N.O.M.A.D. (Node for Offline Media, Archives, and Data) requires x86-64.
+The project publishes Docker images only for `linux/amd64`, and the installer assumes
+NVIDIA GPU passthrough. The Pi 5 in my deck uses ARM64, so Docker can't pull those images
+for it. I'll need a separate x64 single-board computer to run NOMAD alongside the Pi.
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -43,7 +39,7 @@ There is no honest "flash it and go" here. NOMAD joins the deck only once you ad
 
 ---
 
-## What You Need
+## What you need
 
 **Not in inventory yet** — this whole module is forward-looking.
 
@@ -59,7 +55,7 @@ There is no honest "flash it and go" here. NOMAD joins the deck only once you ad
 
 ---
 
-## Get It Running
+## Get it running
 
 This stays **conditional on acquiring x64 hardware.** Nothing below runs on the Pi 5.
 
@@ -100,7 +96,7 @@ NOMAD has **no serial/USB tie-in** to the deck — it's a network service, not a
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **Architecture is the hard wall:** Pi 5 = ARM64, NOMAD = amd64-only. There is no wiring or
   config trick that changes this — it needs its own x64 silicon.
@@ -113,14 +109,14 @@ NOMAD has **no serial/USB tie-in** to the deck — it's a network service, not a
 - **Power draw:** an always-on extra SBC is a real budget hit for the deck's "stealth"/low-draw
   profiles — plan to power it only when you actually need the library.
 
-## Standalone Mode
+## Standalone mode
 
 NOMAD is **standalone by nature** — it was designed as a self-contained box, so "deck
 integration" is really just pointing the deck's browser at it. With its own screen
 (Hosyond 7" / ELECROW 5") and the ProtoArc keyboard, the LattePanda is a complete offline
 knowledge workstation with no Pi 5 involved at all. Pull it off the deck and it loses nothing.
 
-## Source / Upstream
+## Source / upstream
 
 - Upstream: [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad)
 - Community ARM fork (fallback): [eglische/project-nomad-rpi](https://github.com/eglische/project-nomad-rpi)

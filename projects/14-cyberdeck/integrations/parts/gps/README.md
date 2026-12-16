@@ -1,13 +1,12 @@
 # VK-162 USB GPS (Cyberdeck Integration)
 
-> **Part of:** [Project 14 — The Cyberdeck](../../../README.md) · **Integrations index:** [integrations/](../../README.md)
+> [Project 14. The cyberdeck](../../../README.md) · [All integrations](../../README.md)
 > **Full reference (wardriving GPS options):** [projects/07-kismet-wardriving](../../07-kismet-wardriving/)
-> **Deck role:** One shared GPS feed for every tool, via a single `gpsd` daemon
-> **Status:** Still need (~$15)
+> I still need the GPS receiver (~$15). A single `gpsd` daemon will share its feed with every tool.
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -25,7 +24,7 @@
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - VK-162 USB GPS Module — ~$15, still to order ([INVENTORY.md](../../../../../INVENTORY.md))
 - One free Pi 5 **USB 2.0** port (USB 2.0 #1 in the [wiring map](../../../README.md))
@@ -34,7 +33,7 @@
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Install gpsd
 
@@ -90,7 +89,7 @@ gpsmon        # raw satellite / NMEA monitor
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **One GPS, shared by all:** the daemon is the only thing holding `/dev/ttyACM0`. Kismet,
   Meshtastic, the [dashboard](../dashboard/), and Flock/BLE all read `localhost:2947` — no
@@ -106,14 +105,14 @@ gpsmon        # raw satellite / NMEA monitor
 - **No antenna bulkhead:** the VK-162 has an internal patch antenna — it owns no SMA, so no
   conflict with the five RF bulkheads.
 
-## Standalone Mode
+## Standalone mode
 
 The VK-162 is just a plain USB GPS. Plug it into **any** Linux box, `apt install gpsd
 gpsd-clients`, point `/etc/default/gpsd` at `/dev/ttyACM0`, and it serves NMEA fixes on
 `localhost:2947` for anything that speaks `gpsd` — Kismet, GPSD-aware loggers, `cgps`,
 QGIS, etc. Nothing about the deck wiring is required; pull it out and it works on a laptop.
 
-## Source / Upstream
+## Source / upstream
 
 - GPS module choices, fix-time notes, chipsets: [projects/07-kismet-wardriving](../../07-kismet-wardriving/)
 - `gpsd` project: [gpsd.gitlab.io/gpsd](https://gpsd.gitlab.io/gpsd/)

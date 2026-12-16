@@ -1,6 +1,6 @@
 # Cyberdeck Integration: RaspyJack
 
-> **Source project:** [Project 19 — RaspyJack](../../../19-raspyjack/)
+> [Project 19. RaspyJack](../../../19-raspyjack/)
 > **Board:** Raspberry Pi Zero 2 W (dedicated unit — separate from Pwnagotchi)
 > **Deck role:** Wired network pentesting + Linux-based reconnaissance
 > **Power:** Hub → switch SW9 (or PiSugar battery)
@@ -9,7 +9,7 @@
 
 ---
 
-## What This Does in the Deck
+## What this does in the deck
 
 RaspyJack fills a gap no other device in the deck covers: **wired network attacks.** Every ESP32 board does wireless (WiFi/BLE/RF), but none can plug into an Ethernet port and run Responder, ARP MITM, DNS spoofing, or Nmap scans on a wired LAN.
 
@@ -35,7 +35,7 @@ For wired attacks, run an Ethernet cable from RaspyJack's USB-to-Ethernet adapte
 
 ---
 
-## Hardware Assignment
+## Hardware assignment
 
 | Component | Source | Notes |
 |-----------|--------|-------|
@@ -60,13 +60,13 @@ For wired attacks, run an Ethernet cable from RaspyJack's USB-to-Ethernet adapte
 
 ---
 
-## Standalone Mode
+## Standalone mode
 
 Pull RaspyJack from the dock → power via any USB source or PiSugar battery → fully portable wired/wireless network pentesting toolkit with its own LCD screen and controls.
 
 ---
 
-## Deck Placement
+## Deck placement
 
 RaspyJack + LCD HAT is small enough to mount on the inner lid or side panel of the Pelican case. Route USB-to-Ethernet cable through a waterproof cable gland in the case wall for field connections.
 

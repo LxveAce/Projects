@@ -1,6 +1,6 @@
-# Project 16: BlueJammer-V2 — (Reference Only / Not Operated)
+# Project 16. BlueJammer-V2 reference notes
 
-> **Status:** Cataloged for reference — **NOT built or operated** (see Legal)
+> **Reference only. I haven't built or operated this.** See Legal.
 > **Upstream:** [EmenstaNougat/BlueJammer-V2](https://github.com/EmenstaNougat/BlueJammer-V2)
 > **License:** "All Rights Reserved" (closed-source; pre-compiled binaries only)
 > **What it is:** A 2.4 GHz (and 5 GHz-controller) **RF jammer**.

@@ -452,7 +452,9 @@ CYT-NG occupies a unique niche: it is the only open-source tool that combines **
 
 ---
 
-## Best-Fit Hardware from Your Inventory
+<a id="best-fit-hardware-from-your-inventory"></a>
+
+## Parts from my inventory
 
 ### Recommended Build
 

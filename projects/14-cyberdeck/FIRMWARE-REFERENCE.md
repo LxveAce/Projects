@@ -1,12 +1,12 @@
-# Cyberdeck Firmware Reference
+# Cyberdeck firmware reference
 
-Master firmware reference for all devices and software across the cyberdeck project ecosystem. Covers ESP32-family firmwares, Raspberry Pi images, Flipper Zero custom firmware, and companion software tools.
+I keep the firmware versions for my ESP32 boards and Flipper Zero here, along with the Raspberry Pi images and companion software.
 
 Last updated: 2026-06-09
 
 ---
 
-## Quick-Reference Summary
+## Versions by board
 
 | # | Firmware | Version | Board(s) | Flash Method | GitHub Repo |
 |---|----------|---------|----------|--------------|-------------|

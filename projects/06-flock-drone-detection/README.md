@@ -913,7 +913,9 @@ Some states have additional drone privacy laws. Detection and observation is uni
 
 ---
 
-## Best-Fit Hardware from Your Inventory
+<a id="best-fit-hardware-from-your-inventory"></a>
+
+## Parts from my inventory
 
 ### Recommended Build (Flock Camera Detection)
 

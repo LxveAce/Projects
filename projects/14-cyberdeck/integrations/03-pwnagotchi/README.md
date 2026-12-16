@@ -1,13 +1,13 @@
 # Pwnagotchi — Cyberdeck Integration
 
-> **Part of:** [Project 14 — The Cyberdeck](../../README.md) · **Integrations index:** [integrations/](../README.md)
-> **Full reference (all options):** [projects/03-pwnagotchi](../../../03-pwnagotchi/)
+> [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
+> See all the options in [projects/03-pwnagotchi](../../../03-pwnagotchi/)
 > **Deck role:** Docked companion — drops into a charge/offload bay, runs autonomously
 > **Status:** Troubleshooting (e-ink + HDMI blank — see Verify; likely GPIO solder, test/reflow)
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -32,7 +32,7 @@
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - CanaKit Raspberry Pi Zero 2 W (with 32 GB SD from the kit)
 - Waveshare 2.13" E-Ink HAT **V4** (250x122, SPI) — plugs onto the 40-pin GPIO header
@@ -48,7 +48,7 @@
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Build & flash
 
@@ -158,7 +158,7 @@ Captures verify without a display: `ls -lh /home/pi/handshakes/` over SSH, or th
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **Not on the board set:** owns no acrylic plate, no SMA bulkhead, and no toggle switch
   (SW1–SW7 are all spoken for elsewhere). It is a **drop-in dock occupant**, full stop.
@@ -172,7 +172,7 @@ Captures verify without a display: `ls -lh /home/pi/handshakes/` over SSH, or th
 - **Heat:** safe in foam (low-power Zero 2 W); keep it out of the [cooling](../parts/cooling/) loop
   that serves the Pi 5 and ESP32 plates.
 
-## Standalone Mode
+## Standalone mode
 
 This is the **default** mode — the deck dock is the optional part. Pull the unit from the bay,
 power the PiSugar S, and it runs **fully autonomous** (AUTO/AI mode) in your pocket, hunting
@@ -180,7 +180,7 @@ WPA handshakes on the RT5370 and showing its face on the e-ink. Nothing about do
 the build; the dock only adds charge + offload convenience. Bring it back to the deck to top up
 and dump captures to the Pi 5 over USB.
 
-## Source / Upstream
+## Source / upstream
 
 - Recommended image: [jayofelony/pwnagotchi](https://github.com/jayofelony/pwnagotchi) (Zero 2 W support, v2.9.x+)
 - Community hub: [pwnagotchi.org](https://pwnagotchi.org/getting-started/index.html)

@@ -249,7 +249,7 @@ For flashing a single mode without the Unified Blue boot selector:
 | **CYD 2.8" Touchscreen** | ESP32 (ILI9341) | **Built-in 2.8" TFT (240x320, touch)** | Has a display but classic ESP32 — WiFi-only OUI scanning. Custom firmware needed | ~$8-10 |
 | **AITRIP 4.0" Touchscreen** | ESP32 (ST7796) | **Built-in 4.0" TFT (320x480, touch)** | Same as CYD but larger. WiFi-only limitation applies | ~$15-20 |
 
-### 4C. What You Already Own (From Inventory)
+### 4C. Parts I already have
 
 | Board | Chip | OUI-Spy Capability | Notes |
 |-------|------|-------------------|-------|

@@ -1,13 +1,13 @@
 # BLE Detection (Cyberdeck Integration)
 
-> **Part of:** [Project 14 — The Cyberdeck](../../README.md) · **Integrations index:** [integrations/](../README.md)
-> **Full reference (all options):** [projects/08-ble-detection](../../../08-ble-detection/)
+> [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
+> See all the options in [projects/08-ble-detection](../../../08-ble-detection/)
 > **Deck role:** Bluetooth tracker / device detection (background sweep)
 > **Status:** Ready to build (board in inventory)
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -32,7 +32,7 @@
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - Lonely Binary ESP32 Gold #3 — from the [3-pack](../../../../INVENTORY.md) *(shared with Chasing Your Tail)*
 - U.FL/IPEX → SMA pigtail (15–20 cm) → SMA bulkhead #3
@@ -42,7 +42,7 @@
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Flash the firmware
 
@@ -80,7 +80,7 @@ dashboard, the live BLE device list should populate within a few seconds.
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **Shared board (the big one):** Gold #3 is **also** the [Chasing Your Tail](../10-chasing-your-tail/)
   board. BLE detection and tail detection run from the **same** chip, antenna (SMA #3),
@@ -94,14 +94,14 @@ dashboard, the live BLE device list should populate within a few seconds.
 - **Power modes:** SW3 fully cuts Gold #3 for the "stealth" / low-draw profiles in the
   [power guide](../parts/power/) — zero RF emission when off (disables BLE + tail detection).
 
-## Standalone Mode
+## Standalone mode
 
 Flip **SW3** on with the Pi off and Gold #3 keeps scanning on its own — it just has no
 screen, so to read output you connect a serial monitor (115200 baud) instead of the
 dashboard. The board is headless either way; nothing about the deck wiring stops you from
 pulling Gold #3 out and running it on a bench.
 
-## Source / Upstream
+## Source / upstream
 
 - Upstream firmware: [MatthewKuKanich/ESP32-AirTag-Scanner](https://github.com/MatthewKuKanich/ESP32-AirTag-Scanner)
 - Shared-board companion: [Chasing Your Tail (project 10)](../10-chasing-your-tail/)

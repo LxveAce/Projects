@@ -652,13 +652,15 @@ Keystroke injection device -- multiple options from $5 DIY to $80 commercial.
 
 ---
 
-## 11. Best-Fit Hardware from Your Inventory
+<a id="11-best-fit-hardware-from-your-inventory"></a>
+
+## 11. Parts from my inventory
 
 ### Status: Partially Ready (DIY Route Available)
 
 The official Hak5 USB Rubber Ducky (~$100) is not yet purchased. For a DIY alternative, you need an ESP32 board with native USB HID support.
 
-### DIY Option from Your Inventory
+### Parts I have for the DIY option
 
 | Component | Notes |
 |-----------|-------|

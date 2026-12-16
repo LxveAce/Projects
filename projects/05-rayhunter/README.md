@@ -14,7 +14,7 @@
 8. [Alternative Tools](#8-alternative-tools)
 9. [Feature Brainstorm -- What Else Can This Do](#9-feature-brainstorm----what-else-can-this-do)
 10. [Resources](#10-resources)
-11. [Best-Fit Hardware from Your Inventory](#10-best-fit-hardware-from-your-inventory)
+11. [Parts from my inventory](#10-best-fit-hardware-from-your-inventory)
 
 ---
 
@@ -534,7 +534,9 @@ Phone-based IMSI catcher detector -- runs continuously on a pocket hotspot.
 
 ---
 
-## 10. Best-Fit Hardware from Your Inventory
+<a id="10-best-fit-hardware-from-your-inventory"></a>
+
+## 10. Parts from my inventory
 
 ### Status: Not Ready -- Need Orbic Phone
 

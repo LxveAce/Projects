@@ -1,10 +1,10 @@
 # Project 19: RaspyJack — Portable Network Pentesting Toolkit
 
-> **Status:** Ready to Build (need Waveshare LCD HAT)
+> **Status:** Ready to build once I have the Waveshare LCD HAT.
 > **Difficulty:** Easy-Medium
 > **Hardware:** Raspberry Pi Zero 2 W + Waveshare 1.44" LCD HAT
 > **Repository:** [7h30th3r0n3/Raspyjack](https://github.com/7h30th3r0n3/Raspyjack)
-> **Current Version:** v1.0.6+ (active development)
+> **Version in these notes:** v1.0.6+ (active development)
 > **License:** MIT
 > **Stars:** 1,000+ on GitHub
 

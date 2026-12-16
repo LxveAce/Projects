@@ -9,7 +9,7 @@ This plan supersedes the 2026-06-07 wiring table in `integrations/README.md` to 
 
 ---
 
-## 1. Deck Architecture (one cohesive system)
+## 1. How the boards fit together
 
 ```
                          ┌──────────────────────────────────────────────┐
@@ -162,7 +162,7 @@ BW16 ×3: only 1–2 need external bulkheads; the others can run internal PCB-an
 **Explicitly NOT buying / excluded:**
 - **No operational RF jammer** (BlueJammer) — illegal (47 U.S.C. §333), no research exemption; the deck keeps the *lawful detector* side only.
 - **No Project Nomad on the Pi 5** — it needs x64 (LattePanda); stays a companion, not chassis-core.
-- You already own enough classic-ESP32 2.4GHz radios — don't buy more Golds; spares are spares.
+- I have enough classic-ESP32 2.4GHz radios. I'll keep the spare Golds and skip buying more.
 
 ---
 

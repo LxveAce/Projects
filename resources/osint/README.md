@@ -1,6 +1,6 @@
 # OSINT & CTI
 
-Tools, methodology, workstation setup, training, and legal guidelines for open-source intelligence and cyber threat intelligence.
+I keep my tools, research methods, workstation notes, training links and legal references for open-source intelligence and cyber threat intelligence here.
 
 ---
 
@@ -58,7 +58,7 @@ CTI (Cyber Threat Intelligence) applies OSINT specifically to cybersecurity — 
 | Predicta Search | https://www.predictasearch.com | People search and background check aggregation |
 | 192.com | https://www.192.com/people/search/ | UK-focused people, business, and address lookup |
 | Whoxy | https://www.whoxy.com/ | WHOIS history and reverse WHOIS by owner name/email |
-| IntelTechniques | https://inteltechniques.com/ | Michael Bazzell's comprehensive OSINT search tools and methodology |
+| IntelTechniques | https://inteltechniques.com/ | Michael Bazzell's OSINT search tools and methods |
 
 ### B. Domain, IP & Infrastructure Reconnaissance
 
@@ -203,7 +203,7 @@ CTI (Cyber Threat Intelligence) applies OSINT specifically to cybersecurity — 
 | Lampyre | https://lampyre.io/ | Multi-source intelligence platform with real-time data fusion |
 | OSINT Yoga | https://yoga.osint.ninja/ | Curated OSINT tool selector |
 | Awesome OSINT | https://github.com/jivoi/awesome-osint | Massive curated GitHub list of OSINT tools and resources |
-| OSINT-BIBLE | https://github.com/frangelbarrera/OSINT-BIBLE | Comprehensive 2026 guide to OSINT tools, methodologies, ethics |
+| OSINT-BIBLE | https://github.com/frangelbarrera/OSINT-BIBLE | 2026 guide to OSINT tools, methods and ethics |
 | Bellingcat Toolset | [Google Sheets](https://docs.google.com/spreadsheets/d/18rtqh8EG2q1xBo2cLNyhIDuK9jrPGwYr9DI2UncoqJQ/) | Bellingcat's curated investigation toolkit spreadsheet |
 
 ### I. Blockchain & Cryptocurrency Intelligence
@@ -256,7 +256,7 @@ This repository is one of the most well-organized, CTI-analyst-focused collectio
 - Anti-Phishing Tools -- URL scanners, domain squatting detection
 - Website Security -- SSL analysis, technology fingerprinting
 - Search Engine Tools -- Google dorking, Shodan, Censys guides
-- OSINT Investigation Tools -- the most comprehensive file; 74+ tools across people search, image analysis, geolocation, blockchain, and username enumeration
+- OSINT Investigation Tools is the largest file in this set. It lists 74+ tools across people search, image analysis, geolocation, blockchain, and username enumeration
 - Malware Analysis Tools -- sandboxes, disassemblers, behavioral analysis
 - IOC Feeds -- free and commercial indicator feeds (AlienVault OTX, Abuse.ch, etc.)
 - Network IOC Vetting -- tools to validate whether an IP/domain/hash is malicious

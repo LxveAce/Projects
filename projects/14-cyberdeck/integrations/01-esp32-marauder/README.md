@@ -1,13 +1,13 @@
 # ESP32 Marauder — Cyberdeck Integration
 
-> **Part of:** [Project 14 — The Cyberdeck](../../README.md) · **Integrations index:** [integrations/](../README.md)
-> **Full reference (all options):** [projects/01-esp32-marauder](../../../01-esp32-marauder/)
+> [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
+> See all the options in [projects/01-esp32-marauder](../../../01-esp32-marauder/)
 > **Deck role:** Primary WiFi/BLE offensive tool
 > **Status:** Both Marauders built — CYD #1 (touchscreen) complete, Gold #1 (headless) complete and running standalone in Meshnology Heltec V4 case
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -51,7 +51,7 @@ Three ways to give it a "screen," in order of effort:
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - Lonely Binary ESP32 Gold #1 — from the [3-pack](../../../../INVENTORY.md)
 - CYD 2.8" Touchscreen #1 (ESP32-2432S028R, ILI9341)
@@ -62,7 +62,7 @@ Three ways to give it a "screen," in order of effort:
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Flash the firmware
 
@@ -116,7 +116,7 @@ touchscreen GUI, no Pi or Gold involved.
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **USB/serial budget:** consumes one powered-hub port; Pi reads it at `/dev/ttyUSBx`.
 - **Dashboard:** the Pi 5 [dashboard](../parts/dashboard/) parses Marauder serial output and
@@ -142,7 +142,7 @@ Both Marauders are flashed and working:
 |------|-----|-----------|
 | Lonely Binary ESP32 Gold (single or 3-pack) | Cyberdeck Gold #1 slot (or standalone replacement) | ~$12-36 |
 
-## Standalone Mode
+## Standalone mode
 
 Both Marauders work with the Pi off. **CYD #1** is a self-contained touchscreen Marauder —
 power it and use it by hand (scans, attacks, PCAP to SD). **Gold #1** runs headless in the Heltec V4 case; plug it into any laptop via USB, run [Headless Marauder GUI](https://github.com/LxveAce/headless-marauder-gui), and it's fully operational. Nothing about the deck wiring
@@ -164,7 +164,7 @@ The app's `marauder_core` library is importable — the cyberdeck [dashboard](..
 
 For the manual serial approach (picocom, screen, etc.) and third-party Web Serial GUIs, see [headless-on-kali](headless-on-kali/).
 
-## Source / Upstream
+## Source / upstream
 
 - Upstream firmware: [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder)
 - Headless Marauder GUI: [LxveAce/headless-marauder-gui](https://github.com/LxveAce/headless-marauder-gui)

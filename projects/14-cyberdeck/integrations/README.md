@@ -8,7 +8,7 @@ I also want each board to work outside the case. Check the "Standalone Mode" sec
 
 ---
 
-## How These Guides Differ from the Originals
+## When to use each guide
 
 | | Original project guide (`projects/NN-*/`) | Integration guide (here) |
 |---|---|---|
@@ -21,7 +21,7 @@ The original guides stay separate so I can refer back to the other options.
 
 ---
 
-## Project Integrations
+## Project integrations
 
 Each number matches its project folder.
 
@@ -46,7 +46,7 @@ Each number matches its project folder.
 | 18 | [HaleHound + IoT Recon](18-halehound/) | Multi-protocol attack station + IoT credential harvester | CYD #2 (HaleHound firmware) | [18-halehound](../../18-halehound/) |
 | 19 | [RaspyJack](19-raspyjack/) | Wired network pentesting + Linux recon (Shark Jack alt) | Pi Zero 2 W + 1.44" LCD HAT | [19-raspyjack](../../19-raspyjack/) |
 
-## Hardware Part Guides
+## Hardware guides
 
 These parts are shared across the deck.
 
@@ -63,9 +63,11 @@ These parts are shared across the deck.
 
 ---
 
-## The Master Wiring Decisions (Quick Reference)
+<a id="the-master-wiring-decisions-quick-reference"></a>
 
-These assignments are fixed across every guide so nothing collides.
+## Wiring assignments
+
+I use this table to keep track of which connections I've assigned.
 
 | Board / device | Deck slot | Power | Antenna | Display |
 |----------------|-----------|-------|---------|---------|

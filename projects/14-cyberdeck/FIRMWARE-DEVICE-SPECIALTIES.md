@@ -2,7 +2,7 @@
 
 > This companion to `FIRMWARE-REFERENCE.md` explains which of my boards support each firmware and why. Each section cites upstream sources. The questions at the end still need hardware checks.
 
-## Quick-pick matrix
+## Firmware by board
 
 | Firmware | Best chip | Unique specialty | Owned-board fit (short) |
 |---|---|---|---|
@@ -680,7 +680,7 @@ RayHunter does **not** run on a microcontroller. It runs on a **Linux/Android de
 - **Functional:** Wingtech CT2MHS01, T-Mobile TMOHS1, TP-Link M7310, **PinePhone / PinePhone Pro**, FY UZ801, Moxee hotspot.
 - Theoretically: *any* Qualcomm-modem device with an exposed `/dev/diag` + root.
 
-> **None of the user's owned boards can run this.** See `user_board_fit` — ESP32 (all variants), RTL8720DN/BW16, and the Pi's have no Qualcomm cellular baseband and no `/dev/diag`. The **Orbic RC400L is currently NOT owned**; it (or a TP-Link M7350) must be acquired to use RayHunter at all.
+> **None of the boards in this comparison can run RayHunter.** The ESP32 variants, RTL8720DN/BW16 and Raspberry Pis lack both a Qualcomm cellular baseband and `/dev/diag`. The **Orbic RC400L is currently NOT owned**; it (or a TP-Link M7350) must be acquired to use RayHunter at all.
 
 ### Unique specialty vs the rest of the fleet
 This is the only firmware in the inventory that touches the **cellular layer**. Marauder/ESP32-DIV/etc. attack Wi-Fi/BLE/2.4GHz; Heltec does LoRa; BW16 does dual-band Wi-Fi/BLE. RayHunter is the **defensive cellular-surveillance detector** — it tells you when a Stingray is impersonating a tower near you. There is zero capability overlap, and no owned board can substitute.
@@ -848,7 +848,7 @@ Sources: [repo](https://github.com/7h30th3r0n3/Raspyjack) · [README](https://gi
 
 ---
 
-## Open questions (verify on hardware)
+## What I still need to check on hardware
 
 ### ESP32 Marauder (justcallmekoko/ESP32Marauder)
 1) AITRIP 4" ST7796 — confirm on hardware whether the release's 3.5"/ST7796 bin drives the 4" panel correctly (resolution/rotation/touch offsets may differ); may need a from-source build. 2) LILYGO T-Display-S3 and Heltec LoRa V3 are NOT official koko targets — there are community/TTGO forks, but verify a current, S3-correct build exists (and that the S3 0x0 bootloader offset is used); the Heltec's SX1262 LoRa radio is unused by Marauder. 3) Exact C5 feature parity: the C5 wiki page does not enumerate which attacks are 5GHz-capable vs 2.4-only — verify on the Waveshare C5 whether deauth/evilportal actually function on 5GHz channels, not just scanning. 4) Whether v1.12.1 BLE spam set still includes Samsung/Swift Pair on S3 vs only classic ESP32 — confirm per-chip. 5) NRF24 is listed for koko's dual-NRF hardware, not stock Marauder — confirm none of your target features silently expect it.

@@ -1,7 +1,7 @@
 # Flock & Drone Detection (Cyberdeck Integration)
 
-> **Part of:** [Project 14 — The Cyberdeck](../../README.md) · **Integrations index:** [integrations/](../README.md)
-> **Full reference (all options):** [projects/06-flock-drone-detection](../../../06-flock-drone-detection/)
+> [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
+> See all the options in [projects/06-flock-drone-detection](../../../06-flock-drone-detection/)
 > **Deck role:** ALPR camera detection (Flock) + drone RemoteID detection — both passive, always listening
 > **Status:** Ready to build (boards + display in inventory)
 
@@ -16,7 +16,7 @@ Both are receive-only (they never transmit), both feed serial alerts to the Pi 5
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Flock detector | Drone detector |
 |----------|----------------|----------------|
@@ -35,7 +35,7 @@ Both are receive-only (they never transmit), both feed serial alerts to the Pi 5
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - Lonely Binary ESP32 Gold #2 — from the [3-pack](../../../../INVENTORY.md) (Flock)
 - ESP32-WROOM-32 generic dev board (Drone)
@@ -46,7 +46,7 @@ Both are receive-only (they never transmit), both feed serial alerts to the Pi 5
 
 ---
 
-## Get It Running
+## Get it running
 
 ### Flock board (Gold #2)
 
@@ -105,7 +105,7 @@ Or power SW2 / SW5 on and watch alerts land on **CYD #2** and in the Pi 5 [dashb
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **USB/serial budget:** consumes two powered-hub ports (SW2 + SW5); Pi reads each at its own `/dev/ttyUSBx`.
 - **Dashboard:** the Pi 5 [dashboard](../parts/dashboard/) parses both serial streams. Flock alerts show camera MAC / OUI / RSSI; drone alerts show RemoteID with drone + pilot position. The Pi maps detections to GPS from the shared `gpsd` feed.
@@ -114,11 +114,11 @@ Or power SW2 / SW5 on and watch alerts land on **CYD #2** and in the Pi 5 [dashb
 - **Antenna:** Flock owns bulkhead **#2** only. Drone uses no bulkhead. No RF conflict with the other radios.
 - **Power modes:** SW2 and SW5 independently cut each detector for the low-draw profiles in the [power guide](../parts/power/) — zero RF emission when off (both are receive-only regardless).
 
-## Standalone Mode
+## Standalone mode
 
 Flip **SW2** (and/or **SW5**) on with the Pi off and each board runs on its own — flock-you logs detections to onboard SPIFFS and beeps/flashes on each hit; Sky-Spy keeps scanning RemoteID. Pull either board out and it works on a bench unchanged; it's the same board either way.
 
-## Source / Upstream
+## Source / upstream
 
 - Flock firmware: [colonelpanichacks/flock-you](https://github.com/colonelpanichacks/flock-you)
 - Drone firmware: [colonelpanichacks/Sky-Spy](https://github.com/colonelpanichacks)

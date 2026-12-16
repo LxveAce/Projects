@@ -3,14 +3,14 @@
 > The design shipped as **[LxveAce/universal-flasher](https://github.com/LxveAce/universal-flasher)** (v1.3.x)
 > and later became part of **[LxveAce/cyber-controller](https://github.com/LxveAce/cyber-controller)**
 > ([cybercontroller.org](https://cybercontroller.org)), which is now the maintained home for cyberdeck
-> flashing and device management. This document is retained as the original architecture and roadmap
-> notes; for current downloads and docs, see cyber-controller.
+> flashing and device management. I keep the original design and plans here.
+> See cyber-controller for current downloads and documentation.
 
 > **Built on:** [Headless Marauder GUI](https://github.com/LxveAce/headless-marauder-gui) scaffold
 
 ---
 
-## 1. What This Is
+## 1. My original plan
 
 A single desktop application that can flash, configure, and control **every device in the cyberdeck** — and any standalone build from this project collection. One app replaces:
 

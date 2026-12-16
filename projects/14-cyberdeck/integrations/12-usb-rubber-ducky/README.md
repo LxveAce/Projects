@@ -1,13 +1,13 @@
 # USB Rubber Ducky — Cyberdeck Integration
 
-> **Part of:** [Project 14 — The Cyberdeck](../../README.md) · **Integrations index:** [integrations/](../README.md)
-> **Full reference (all options):** [projects/12-usb-rubber-ducky](../../../12-usb-rubber-ducky/)
+> [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
+> See all the options in [projects/12-usb-rubber-ducky](../../../12-usb-rubber-ducky/)
 > **Deck role:** Keystroke-injection payload runner — a stored dongle, plugged in only when needed
 > **Status:** DIY route (buy a small ESP32-S2 Mini; flashed with the deck's web flasher)
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -39,7 +39,7 @@
 
 ---
 
-## What You Need
+## What you need
 
 - **ESP32-S2 Mini** dev board (~$5-8) — buy one; native USB HID is required
 - USB cable / direct USB plug for the board (also used for flashing)
@@ -50,7 +50,7 @@
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Flash the DIY Ducky
 
@@ -107,7 +107,7 @@ STRINGLN Hello from the deck Ducky!
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **USB/serial budget:** consumes **nothing** in standby — it's a stored dongle, not a
   hub-attached board. No SW toggle, no `/dev/ttyUSB*` claim, no antenna bulkhead.
@@ -119,14 +119,14 @@ STRINGLN Hello from the deck Ducky!
   payload library / clone the upstream repo.
 - **Authorization scope:** only fire payloads at hardware you own or are contracted to test.
 
-## Standalone Mode
+## Standalone mode
 
 This subsystem is standalone by design — it never wires into the chassis. The ESP32-S2 +
 SuperWiFiDuck dongle works the same on a bench, in a pocket, or plugged into any host: power
 comes from the target's USB port, payloads are managed over its own WiFi AP. The deck is just
 where it's stored and (optionally) tested against the Pi 5.
 
-## Source / Upstream
+## Source / upstream
 
 - DIY firmware: [wasdwasd0105/SuperWiFiDuck](https://github.com/wasdwasd0105/SuperWiFiDuck)
 - Payloads: [hak5/usbrubberducky-payloads](https://github.com/hak5/usbrubberducky-payloads)

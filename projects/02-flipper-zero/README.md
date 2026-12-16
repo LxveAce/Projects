@@ -15,7 +15,7 @@
 7. [Pricing and Where to Buy](#7-pricing-and-where-to-buy)
 8. [Sources](#sources)
 9. [Feature Brainstorm -- What Else Can This Do](#9-feature-brainstorm----what-else-can-this-do)
-10. [Best-Fit Hardware from Your Inventory](#10-best-fit-hardware-from-your-inventory)
+10. [Parts from my inventory](#10-best-fit-hardware-from-your-inventory)
 
 ---
 
@@ -542,11 +542,13 @@ Flipper Zero is standalone by nature -- it is a pocket device with a built-in ba
 
 ---
 
-## 10. Best-Fit Hardware from Your Inventory
+<a id="10-best-fit-hardware-from-your-inventory"></a>
+
+## 10. Parts from my inventory
 
 ### Status: Not Yet Purchased
 
-The Flipper Zero requires its own purchase (~$170) and has a separate ESP32 addon (AWOK Dual C5 Touch, ~$25-40) that plugs into its GPIO header. Standard ESP32 dev boards from your inventory are not pin-compatible with the Flipper GPIO interface.
+The Flipper Zero requires its own purchase (~$170) and has a separate ESP32 addon (AWOK Dual C5 Touch, ~$25-40) that plugs into its GPIO header. The standard ESP32 dev boards in my inventory are not pin-compatible with the Flipper GPIO interface.
 
 ### What to Buy
 
@@ -555,7 +557,7 @@ The Flipper Zero requires its own purchase (~$170) and has a separate ESP32 addo
 | Flipper Zero | ~$170 | From [flipper.net](https://flipper.net/products/flipper-zero) or [authorized resellers](https://flipper.net/pages/resellers) |
 | AWOK Dual C5 Touch ESP32 board | ~$25-40 | WiFi/BLE addon with ESP32-C5 for 5GHz support |
 
-### From Your Inventory
+### Parts I already have
 
 | Component | Use |
 |-----------|-----|

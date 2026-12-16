@@ -1,13 +1,13 @@
 # Kismet Wardriving (Cyberdeck Integration)
 
-> **Part of:** [Project 14 — The Cyberdeck](../../README.md) · **Integrations index:** [integrations/](../README.md)
-> **Full reference (all options):** [projects/07-kismet-wardriving](../../../07-kismet-wardriving/)
+> [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
+> See all the options in [projects/07-kismet-wardriving](../../../07-kismet-wardriving/)
 > **Deck role:** WiFi mapping / wardriving — passive recon, runs natively on the Pi 5
 > **Status:** Ready to build (need GPS module)
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -29,7 +29,7 @@
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - Raspberry Pi 5 8GB — the deck [brain](../parts/pi5-brain/) (Kali, already flashed)
 - **Panda PAU0F** AXE3000 WiFi 6E USB 3.0 adapter (primary monitor)
@@ -41,7 +41,7 @@
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Install & configure (on Kali)
 
@@ -94,7 +94,7 @@ see both data sources up, a live AP count, and GPS coordinates populating.
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **USB budget:** Panda owns a **Pi 5 USB 3.0 port directly** (no hub, no switch); RT5370 takes
   one powered-hub port behind **SW6**; VK-162 shares GPS over `gpsd`.
@@ -109,14 +109,14 @@ see both data sources up, a live AP count, and GPS coordinates populating.
 - **Passive by design:** Kismet never transmits — zero RF emission from the capture itself,
   fitting the deck's stealth profiles.
 
-## Standalone Mode
+## Standalone mode
 
 Nothing here is deck-specific — Kismet runs on **any Kali box**. Plug the Panda (and optionally
 the RT5370) and VK-162 into a laptop running Kali, repeat the install/config above, and launch
 with `--override wardrive`. It's the same software stack; only the USB/antenna plumbing changes.
 WiGLE CSV export and `.kismet` DBs come out identical whether on the deck or a bench laptop.
 
-## Source / Upstream
+## Source / upstream
 
 - Upstream: [Kismet Wireless](https://www.kismetwireless.net/) · [Wardrive mode docs](https://www.kismetwireless.net/docs/readme/configuring/wardrive/)
 - Full options, hardware tiers, WiGLE workflow, legal notes: [projects/07-kismet-wardriving](../../../07-kismet-wardriving/)

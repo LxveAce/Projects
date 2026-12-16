@@ -20,7 +20,7 @@
 
 ### What Is BLE?
 
-Bluetooth Low Energy (BLE), introduced in the Bluetooth 4.0 specification, is a wireless protocol designed for short-range communication with minimal power consumption. Unlike Classic Bluetooth (used for audio streaming, file transfer), BLE is optimized for periodic, small data bursts -- making it ideal for beacons, sensors, trackers, and presence detection.
+Bluetooth 4.0 introduced Bluetooth Low Energy (BLE) for short-range devices that need to conserve power. Classic Bluetooth handles audio streams and file transfers. BLE sends small bursts of data at intervals, which suits beacons, sensors, trackers and presence detection.
 
 ### The BLE Advertising Mechanism
 
@@ -683,7 +683,9 @@ Passively receiving BLE advertising packets that are broadcast publicly is gener
 
 ---
 
-## 10. Best-Fit Hardware from Your Inventory
+<a id="10-best-fit-hardware-from-your-inventory"></a>
+
+## 10. Parts from my inventory
 
 ### Recommended Build
 

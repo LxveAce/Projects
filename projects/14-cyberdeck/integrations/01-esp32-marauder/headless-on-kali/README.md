@@ -1,6 +1,6 @@
 # Headless Marauder on Kali Linux — Drive It + Open-Source GUIs
 
-> **Part of:** [ESP32 Marauder — Cyberdeck Integration](../README.md) · [Project 14 — The Cyberdeck](../../../README.md)
+> [ESP32 Marauder in the cyberdeck](../README.md) · [Project 14. The cyberdeck](../../../README.md)
 > **For:** the **Gold board** Marauder (flashed with the standard ESP32 build, **no screen**).
 
 > **Recommended:** Use **[Headless Marauder GUI](https://github.com/LxveAce/headless-marauder-gui)** — a dedicated app with four front-ends (Qt GUI, Tkinter, TUI, browser), 70+ commands, live tables, firmware flasher, and data logging. Pre-built ARM64 binaries available for the Pi. The rest of this page covers the manual serial approach and third-party Web Serial GUIs if you want alternatives.
@@ -170,7 +170,7 @@ The board isn't showing up as a serial port. Work down this list — on Kali the
    [usbipd-win](https://github.com/dorssel/usbipd-win) (`usbipd bind` then `usbipd attach --wsl`).
 7. Still nothing? Try a different cable/port, and confirm the board powers on (its LED).
 
-## Source / Upstream
+## Source / upstream
 
 - **Headless Marauder GUI:** [LxveAce/headless-marauder-gui](https://github.com/LxveAce/headless-marauder-gui) — the recommended control app (Qt/Tk/TUI/Browser, ARM64 binary for Pi)
 - Marauder CLI reference: [justcallmekoko/ESP32Marauder Wiki — CLI](https://github.com/justcallmekoko/ESP32Marauder/wiki/cli) · [CLI Usage](https://github.com/justcallmekoko/ESP32Marauder/wiki/cli-usage)

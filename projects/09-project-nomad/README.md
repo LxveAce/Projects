@@ -2,7 +2,7 @@
 
 **Node for Offline Media, Archives, and Data**
 
-> An offline knowledge server with local AI, Wikipedia, Khan Academy, survival references, and more — runs on a single box, no internet required.
+> One offline server holds Wikipedia, Khan Academy, survival references and other resources, including local AI.
 
 ---
 
@@ -700,7 +700,9 @@ Offline knowledge server -- currently BLOCKED on ARM (Pi 5). Standalone deployme
 
 ---
 
-## 11. Best-Fit Hardware from Your Inventory
+<a id="11-best-fit-hardware-from-your-inventory"></a>
+
+## 11. Parts from my inventory
 
 ### Status: Blocked -- Need x64 SBC
 

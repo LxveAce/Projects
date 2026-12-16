@@ -33,10 +33,10 @@ I keep the deck software in separate repositories. The badges show their current
 - **[universal-flasher](https://github.com/LxveAce/universal-flasher)** flashes ESP32 firmware and writes Kali, Tails or Arch to USB. No controller or logger.
 - **[headless-marauder-gui](https://github.com/LxveAce/headless-marauder-gui)** is a standalone ESP32 Marauder controller and multi-firmware flasher.
 
-**Still open:**
-- Bump the vendored Marauder GUI snapshot to the current upstream release and point readers at its Releases page.
-- Add a lightweight CI check (`python -m py_compile`) to guard the one vendored code snapshot.
-- Build out the projects still marked *Ready to Build* as the remaining parts land.
+### What I still plan to do
+- Update the copy of Marauder GUI here and link to the upstream Releases page.
+- Run `python -m py_compile` in CI to check the copy for syntax errors.
+- Start the projects marked *Ready to Build* as the last parts arrive.
 <!-- STATUS-ROADMAP:END -->
 
 ---
@@ -129,13 +129,13 @@ I've planned the [cyberdeck](projects/14-cyberdeck/) around 14 devices, 7 SMA bu
 | Troubleshooting | Built but has issues to resolve |
 | In Transit | Hardware ordered, awaiting delivery |
 | Blocked (ARM) | Hardware incompatibility preventing progress |
-| Need Hardware | Missing key component(s) |
+| Need Hardware | I'm missing at least one essential part |
 | Not Yet Purchased | Primary hardware not yet bought |
-| Reference only | Cataloged for reference; not built or operated |
+| Reference only | I've kept notes on it but haven't built or operated it |
 
 ---
 
-## Hardware Inventory
+## Hardware inventory
 
 I keep the [full parts list](INVENTORY.md) with the datasheets, drivers and setup guides.
 
@@ -178,7 +178,7 @@ My estimate is ~$1,900–$2,200. See [INVENTORY.md](INVENTORY.md) for the itemiz
 
 ---
 
-## What I Still Need
+## What I still need
 
 | Item | For Project | Est. Price | Priority |
 |------|-----------|-----------|----------|
@@ -207,7 +207,7 @@ My estimate is ~$1,900–$2,200. See [INVENTORY.md](INVENTORY.md) for the itemiz
 
 ---
 
-## Projects I Can Start Right Now
+## Projects I can start with what I have
 
 ### 1. OSINT (Software Only)
 No hardware needed. Install tools and start practicing. See [OSINT resource guide](resources/osint/).
@@ -257,7 +257,7 @@ The Pi 5 uses ARM. I'm weighing a LattePanda Delta 3 against QEMU/box64 emulatio
 
 ---
 
-## Video References & Guides
+## Video references and guides
 
 ### Project-Specific Videos
 | Video | Project | Link |
@@ -353,7 +353,7 @@ The Pi 5 uses ARM. I'm weighing a LattePanda Delta 3 against QEMU/box64 emulatio
 
 ---
 
-## Shared Hardware
+## Shared hardware
 
 I check [my inventory](INVENTORY.md) before each build. Some of the ESP32 boards, Pis, WiFi adapters and accessories show up on several parts lists.
 - **ESP32 boards** (Lonely Binary 3-pack, WROOM-32, AEDIKO breakouts) -> Marauder, BLE Detection, Flock Detection, Chasing Your Tail, OUI-Spy (WiFi-only modes)

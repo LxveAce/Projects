@@ -15,7 +15,7 @@ An AI-powered WiFi auditing tool built on Raspberry Pi Zero W, using deep reinfo
 7. [Verify Captures Without Display](#7-verify-captures-without-display)
 8. [Feature Brainstorm -- What Else Can This Do](#8-feature-brainstorm----what-else-can-this-do)
 9. [All Resources](#9-all-resources)
-10. [Best-Fit Hardware from Your Inventory](#9-best-fit-hardware-from-your-inventory)
+10. [Parts from my inventory](#9-best-fit-hardware-from-your-inventory)
 
 ---
 
@@ -775,7 +775,9 @@ Pocket AI handshake capture unit -- runs autonomously on battery.
 
 ---
 
-## 9. Best-Fit Hardware from Your Inventory
+<a id="9-best-fit-hardware-from-your-inventory"></a>
+
+## 9. Parts from my inventory
 
 ### Recommended Build
 

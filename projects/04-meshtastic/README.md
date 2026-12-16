@@ -16,7 +16,7 @@
 10. [Use Cases and Integration with Project Nomad](#10-use-cases-and-integration-with-project-nomad)
 11. [Feature Brainstorm -- What Else Can This Do](#11-feature-brainstorm----what-else-can-this-do)
 12. [Sources](#12-sources)
-13. [Best-Fit Hardware from Your Inventory](#12-best-fit-hardware-from-your-inventory)
+13. [Parts from my inventory](#12-best-fit-hardware-from-your-inventory)
 14. [Cyberdeck Integration](#13-cyberdeck-integration)
 
 ---
@@ -712,7 +712,9 @@ Pair Meshtastic (long-range text/GPS) with HAVEN (IP mesh/internet sharing) and 
 
 ---
 
-## 12. Best-Fit Hardware from Your Inventory
+<a id="12-best-fit-hardware-from-your-inventory"></a>
+
+## 12. Parts from my inventory
 
 ### Recommended Build
 

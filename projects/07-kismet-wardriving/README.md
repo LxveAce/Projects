@@ -712,7 +712,9 @@ Laws vary significantly by country. Some jurisdictions (e.g., Germany, parts of 
 
 ---
 
-## 11. Best-Fit Hardware from Your Inventory
+<a id="11-best-fit-hardware-from-your-inventory"></a>
+
+## 11. Parts from my inventory
 
 ### Recommended Build
 

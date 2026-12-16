@@ -1,8 +1,8 @@
-# Amazon Purchase Links
+# My Amazon parts list
 
-All items purchased for security/hardware projects. See [INVENTORY.md](INVENTORY.md) for full details, datasheets, and project assignments.
+I bought these parts for my hardware and security projects. I keep the specs, datasheets and project assignments in [INVENTORY.md](INVENTORY.md).
 
-**Estimated Total Spend: ~$1,250 - $1,450**
+I estimate I spent about $1,250 to $1,450.
 
 ---
 

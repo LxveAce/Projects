@@ -1,13 +1,13 @@
 # Antennas & SMA Bulkhead Panel (Cyberdeck Integration)
 
-> **Part of:** [Project 14 — The Cyberdeck](../../../README.md) · **Integrations index:** [integrations/](../../README.md)
-> **Full reference (all options):** [projects/14-cyberdeck — §6 Antenna Management](../../../README.md#6-antenna-management)
-> **Deck role:** External RF I/O — one sealed bulkhead panel feeds every radio
+> [Project 14. The cyberdeck](../../../README.md) · [All integrations](../../README.md)
+> See all the options in [projects/14-cyberdeck — §6 Antenna Management](../../../README.md#6-antenna-management)
+> All the external radio connections share one sealed bulkhead panel.
 > **Status:** Ready to build (bulkheads, pigtails, antennas in inventory)
 
 ---
 
-## The Decision
+## What I picked
 
 One side wall gets **five IP67 waterproof SMA bulkheads** (O-ring sealed), each fed by a
 U.FL/IPEX → SMA pigtail from the board that owns it. Antennas screw on outside; internal-PCB
@@ -34,7 +34,7 @@ boards (WROOM-32, CYDs) get **no** bulkhead.
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - 5× IP67 waterproof SMA bulkhead connectors, O-ring sealed (e.g. Exgoofit 5-pack)
 - 5× U.FL/IPEX → SMA pigtail, 15–20 cm (one per board above)
@@ -49,7 +49,7 @@ boards (WROOM-32, CYDs) get **no** bulkhead.
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Drill + seal the bulkheads
 
@@ -94,7 +94,7 @@ For each Gold board and the Heltec V3 (the WROOM-32 and CYDs are skipped — PCB
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **Bulkhead ownership (no collisions):**
   - **#1** → [Gold #1 / Marauder](../../01-esp32-marauder/) (2.4/5.8 GHz)
@@ -137,14 +137,13 @@ field-swappable frequency bands.
 
 ---
 
-## Standalone Mode
+## Standalone mode
 
-**N/A** — the bulkhead panel is chassis infrastructure, not a board. It has no standalone
-function of its own; it simply gives each board's radio a sealed external antenna. Pull any
+The panel stays on the case. Its only job is to give the radios sealed external antenna connections. Pull any
 board out of the deck and it reverts to its own onboard IPEX (snap the antenna straight to the
 board) — see that board's guide for its standalone notes.
 
-## Source / Upstream
+## Source / upstream
 
 - Full antenna design, routing, and waterproofing rationale: [projects/14-cyberdeck — §6 Antenna Management](../../../README.md#6-antenna-management)
 - Antenna/adapter parts: [INVENTORY.md](../../../../../INVENTORY.md)

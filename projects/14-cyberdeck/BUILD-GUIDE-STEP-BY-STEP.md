@@ -1,6 +1,6 @@
 # Cyberdeck assembly guide
 
-This Raspberry Pi 5 build uses only the hardware on hand. Flash each module separately, test it on the bench and check it off before mounting it. Tracking down a dead board inside a sealed case is ten times harder.
+This Raspberry Pi 5 build uses only the hardware on hand. Flash each module separately, test it on the bench and check it off before mounting it. It's ten times harder to track down a dead board once I've sealed the case.
 
 > **Which guide to use.** `BUILD-GUIDE.md` assumes I have working parts that aren't available for this build (a live Pi Zero 2 W for RaspyJack, a VK-162 GPS, an Anker 347 specifically). I based this guide on the boards I own and the firmware I tested (Marauder, Bruce, HaleHound, ESP32-DIV v1.1.0, GhostESP, BW16 Vampire Deauther, Meshtastic). Use this guide for wiring and flashing. I've marked the corrections inline so I can update the older guide later.
 
@@ -8,7 +8,7 @@ This Raspberry Pi 5 build uses only the hardware on hand. Flash each module sepa
 
 ---
 
-## 0. The Fleet → Role Map (what each owned part becomes)
+## 0. What each part does in my build
 
 I use these assignments throughout the build. Spares stay on the shelf.
 

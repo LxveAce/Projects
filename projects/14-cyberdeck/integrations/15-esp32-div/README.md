@@ -1,13 +1,13 @@
 # ESP32-DIV — Cyberdeck Integration
 
-> **Part of:** [Project 14 — The Cyberdeck](../../README.md) · **Integrations index:** [integrations/](../README.md)
-> **Full reference:** [projects/15-esp32-div](../../../15-esp32-div/)
+> [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
+> See [projects/15-esp32-div](../../../15-esp32-div/)
 > **Deck role:** Handheld multitool companion — fills the deck's **Sub-GHz / IR / RFID-NFC / 2.4 GHz-raw** gaps
 > **Status:** Evaluating / to build (MIT, open hardware)
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -28,7 +28,7 @@
 
 ---
 
-## What You Need
+## What you need
 
 - An **ESP32-DIV** (build the open-hardware main board + RF shield, or buy a made one).
 - microSD (FAT32) for captures / saved profiles / wardrive logs.
@@ -37,7 +37,7 @@
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Flash / set up
 1. Build or obtain the board + shield (Gerbers/BOM upstream).
@@ -60,7 +60,7 @@
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **No chassis slot / SMA / switch** — it's a self-powered handheld, not in the [master wiring table](../README.md).
 - **Fills real gaps:** the deck's offensive radios are WiFi/BLE only (Marauder) + LoRa (Meshtastic);
@@ -69,12 +69,12 @@
   the deck for those; use ESP32-DIV for the other bands. Sub-GHz/RFID/IR overlap the [Flipper](../02-flipper-zero/).
 - **Jam modes excluded** — illegal to operate; don't use them (see [project 16](../16-bluejammer/) legal note).
 
-## Standalone Mode
+## Standalone mode
 
 Fully standalone — its own ESP32-S3, touchscreen, and battery. Pull it from the deck and it's a
 complete handheld multitool; the deck is just a charge bay + profile-offload point.
 
-## Source / Upstream
+## Source / upstream
 
 - [cifertech/esp32-div](https://github.com/cifertech/esp32-div) (MIT) · [cifertech.net](https://cifertech.net)
 - Full project notes: [projects/15-esp32-div](../../../15-esp32-div/)

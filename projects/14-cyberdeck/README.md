@@ -1,6 +1,6 @@
-# Project 14: The Cyberdeck -- All-In-One Portable Security Toolkit
+# Project 14. My portable security cyberdeck
 
-> **Status:** Brainstorm / Concept Phase
+> I'm still working out the design.
 > **Goal:** Integrate the Pi 5, ESP32 Marauder, Meshtastic, Pwnagotchi, Flock detection, BLE scanning, Chasing Your Tail, Kismet wardriving, and all associated hardware into a single portable, battery-powered cyberdeck case.
 
 ---

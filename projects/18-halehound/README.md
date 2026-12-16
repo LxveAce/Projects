@@ -1,11 +1,11 @@
 # Project 18: HaleHound — ESP32 CYD Multi-Protocol Attack Toolkit
 
-> **Status:** Ready to Build
+> **Status:** Ready to build
 > **Difficulty:** Medium
 > **Hardware:** ESP32 2.8" CYD Touchscreen (already in inventory)
 > **Repository:** [JesseCHale/HaleHound-CYD](https://github.com/JesseCHale/HaleHound-CYD)
 > **Website:** [halehound.com](https://halehound.com/)
-> **Current Version:** v3.5.5 (April 2026)
+> **Version in these notes:** v3.5.5 (April 2026)
 > **License:** Open source (community-driven)
 
 ---

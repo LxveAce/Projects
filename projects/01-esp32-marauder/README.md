@@ -14,7 +14,7 @@
 8. [Troubleshooting](#8-troubleshooting)
 9. [Legal Considerations](#9-legal-considerations)
 10. [All Resource Links](#10-all-resource-links)
-11. [Best-Fit Hardware from Your Inventory](#11-best-fit-hardware-from-your-inventory)
+11. [Parts from my inventory](#11-best-fit-hardware-from-your-inventory)
 12. [Feature Brainstorm -- What Else Can This Do](#12-feature-brainstorm----what-else-can-this-do)
 13. [Cyberdeck Integration](#13-cyberdeck-integration)
 
@@ -748,7 +748,9 @@ Using ESP32 Marauder against any network or device you do not own or have explic
 
 ---
 
-## 11. Best-Fit Hardware from Your Inventory
+<a id="11-best-fit-hardware-from-your-inventory"></a>
+
+## 11. Parts from my inventory
 
 ### Recommended Build
 

@@ -1,7 +1,7 @@
 # Cyberdeck Integration: OUI-Spy — Passive Surveillance Detection
 
-> **Source project:** [Project 17 — OUI-Spy](../../../17-oui-spy/)
-> **Integrations index:** [integrations/](../README.md)
+> [Project 17. OUI-Spy](../../../17-oui-spy/)
+> [All integrations](../README.md)
 > **Board:** LILYGO T-Display S3 (ESP32-S3, built-in 1.9" TFT) — running OUI-SPY Unified Blue
 > **Deck role:** Passive surveillance detector + RF direction-finding companion
 > **Power:** Own USB / LiPo (companion — **not** chassis-wired, no hub switch / SMA slot)
@@ -10,7 +10,7 @@
 
 ---
 
-## What This Does in the Deck
+## What this does in the deck
 
 OUI-Spy is the deck's **passive, receive-only surveillance detector**. It listens for the
 wireless fingerprints of cameras, drones, and trackers and tells you what's watching *you* —
@@ -31,7 +31,7 @@ so it can't live inside a sealed case.
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -71,7 +71,7 @@ It overlaps on purpose and is **passive-only** — keep the transmit-based forks
 
 ---
 
-## What You Need
+## What you need
 
 - LILYGO T-Display S3 (~$18–25) — built-in TFT + JST LiPo connector
 - Passive piezo buzzer (3.3 V, through-hole) — ~$1–3
@@ -82,7 +82,7 @@ It overlaps on purpose and is **passive-only** — keep the transmit-based forks
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Flash the firmware
 
@@ -121,7 +121,7 @@ esptool.py --chip esp32s3 --baud 921600 write_flash \
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **No chassis resources consumed** — companion device, so it takes **no SMA bulkhead and no
   hub switch** (it isn't in the [master wiring table](../README.md#the-master-wiring-decisions-quick-reference),
@@ -133,7 +133,7 @@ esptool.py --chip esp32s3 --baud 921600 write_flash \
   [shared VK-162 GPS](../parts/gps/).
 - **Frequency:** 2.4 GHz only — no conflict with the deck's SMA radios.
 
-## Standalone Mode
+## Standalone mode
 
 This is its natural state. Charge it, drop it in a pocket, walk. All four modes run with the
 deck off and no Pi, laptop, or phone (the phone is only needed for first-time mode config and
@@ -148,7 +148,7 @@ FAA Remote ID, violates 14 CFR 89 / FCC) and **UniPwn** (robot exploitation, CFA
 mirroring the deck's [no-jammer rule](../16-bluejammer/). Full analysis in
 [Project 17 §14](../../../17-oui-spy/#14-legal-considerations).
 
-## Source / Upstream
+## Source / upstream
 
 - Unified Blue firmware: [colonelpanichacks/oui-spy-unified-blue](https://github.com/colonelpanichacks/oui-spy-unified-blue)
 - Omni fork (7–8 concurrent engines + Flutter app): [lukeswitz/oui-spy-unified-blue](https://github.com/lukeswitz/oui-spy-unified-blue)

@@ -1,6 +1,6 @@
 # Cyberdeck Integration: HaleHound + IoT Recon
 
-> **Source project:** [Project 18 — HaleHound](../../../18-halehound/)
+> [Project 18. HaleHound](../../../18-halehound/)
 > **Board:** ESP32 2.8" CYD Touchscreen #2
 > **Deck role:** Multi-protocol attack station + IoT Recon credential harvester
 > **Power:** Hub → switch SW8
@@ -9,7 +9,7 @@
 
 ---
 
-## What This Does in the Deck
+## What this does in the deck
 
 HaleHound on CYD #2 is a **standalone multi-protocol attack station** that does NOT require the Pi 5. It has its own touchscreen, its own menus, and operates independently. You tap through attacks on its screen.
 
@@ -38,7 +38,7 @@ Marauder focuses on WiFi/BLE. HaleHound adds SubGHz, NFC, IR, and most important
 
 ---
 
-## Hardware Assignment
+## Hardware assignment
 
 | Component | Source | Notes |
 |-----------|--------|-------|
@@ -70,13 +70,13 @@ CYD #2 was previously shared between Flock display and general use. With this ch
 
 ---
 
-## Standalone Mode
+## Standalone mode
 
 Pull CYD #2 out of the deck → plug into any USB power source → full HaleHound toolkit on its own screen. No Pi, no laptop, no phone needed. Pocket-sized attack station.
 
 ---
 
-## Deck Placement
+## Deck placement
 
 CYD #2 mounts vertically on the side panel or DIN rail inside the Pelican case. Its 2.8" screen faces up/out for touch access. USB cable runs to the powered hub for power (and optionally to Pi 5 for serial monitoring).
 

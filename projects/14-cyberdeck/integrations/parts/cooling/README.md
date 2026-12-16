@@ -1,13 +1,13 @@
-# Cooling — 3-Layer Sealed System — Cyberdeck Integration
+# Cooling the sealed cyberdeck in 3 layers
 
-> **Part of:** [Project 14 — The Cyberdeck](../../../README.md) · **Integrations index:** [integrations/](../../README.md)
-> **Full reference (all options):** [projects/14-cyberdeck — Section 9 Cooling](../../../README.md)
+> [Project 14. The cyberdeck](../../../README.md) · [All integrations](../../README.md)
+> See all the options in [projects/14-cyberdeck — Section 9 Cooling](../../../README.md)
 > **Deck role:** Cool a SEALED Pelican 1300 NF without breaking IP67
 > **Status:** Ready to build (fans + heatsinks + vent in inventory)
 
 ---
 
-## The Decision
+## What I picked
 
 A sealed Pelican 1300 with a Pi 5 + 5 ESP32s + power bank makes ~21W peak (~12W typical) of
 heat. The Pi 5 throttles at **85C** — opening the case to vent it defeats IP67. So the deck
@@ -32,7 +32,7 @@ cools the internals **without breaching the seal**, using three layers. Target: 
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - 2× Coolerguys CG4010M12-IP67 waterproof fans (40×40×10mm, 12V, IP67, dual ball bearing)
 - Noctua NF-A4x10 5V internal circulator fan
@@ -46,7 +46,7 @@ cools the internals **without breaching the seal**, using three layers. Target: 
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Mount the wall fans and seal them
 
@@ -102,7 +102,7 @@ increase fan speed, add thermal pads, or add a second membrane vent.
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **Power rail:** the IP67 fans are **12V** and draw from the 5V→12V boost converter documented
   in the [power guide](../power/) — they do **not** use a hub toggle port. The Noctua draws 5V
@@ -114,13 +114,12 @@ increase fan speed, add thermal pads, or add a second membrane vent.
 - **Thermal budget:** ~12W of the ~21W peak is the loaded Pi 5; that component gets the
   heatsink + thermal pad + direct Noctua airflow, which is why it stays under the 85C throttle.
 
-## Standalone Mode
+## Standalone mode
 
-N/A — cooling is a chassis-level subsystem, not a removable board. It exists only to keep the
-sealed deck under throttle temps; there is nothing to run on a bench by itself. If you ever
+I designed the cooling around the sealed case to keep temperatures below the throttle point. There's no separate board to run on the bench. If you ever
 operate the deck lid-open, the IP67 fans can be switched off (natural convection handles it).
 
-## Source / Upstream
+## Source / upstream
 
 - Full design, thermal budget, expected temps, wiring: [projects/14-cyberdeck — Section 9 Cooling](../../../README.md)
 - Coolerguys CG4010M12-IP67 fans, Noctua NF-A4x10, Amphenol VENT-PS1 — see [INVENTORY.md](../../../../../INVENTORY.md)

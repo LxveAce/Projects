@@ -2,7 +2,7 @@
 
 I bought these parts from Amazon and specialty PCB shops. Each category includes links to manufacturer pages, datasheets and setup guides where available.
 
-**Estimated Total Spend: ~$2,850 - $3,200**
+I estimate I've spent about $2,850 to $3,200.
 
 ---
 
@@ -172,7 +172,7 @@ I bought these parts from Amazon and specialty PCB shops. Each category includes
 
 ---
 
-## New arrivals (2026-08-21 order ingest)
+## Parts from the 2026-08-21 order
 
 Latest batch from the Amazon order history — including the content-creation and hardware-repair gear the owner uses (rows 15–17 reclassified included 2026-08-21).
 
@@ -200,7 +200,7 @@ Latest batch from the Amazon order history — including the content-creation an
 
 ---
 
-## Inventory by Project
+## Inventory by project
 
 ### Pwnagotchi
 - [x] CanaKit Raspberry Pi Zero 2 W Starter Kit
@@ -300,7 +300,7 @@ Latest batch from the Amazon order history — including the content-creation an
 
 ---
 
-## Quantity Impact Analysis
+## How many parts I need
 
 Some items were purchased in multiples, allowing dedicated assignment to separate rigs:
 
@@ -324,7 +324,7 @@ Some items were purchased in multiples, allowing dedicated assignment to separat
 
 ---
 
-## Photo-verified component detail (2026-07-27)
+## What I could identify in the 2026-07-27 photos
 
 > Each in-hand device below was photographed and dissected at the component level — chip IDs read off the silkscreen where
 > legible (otherwise inferred from board class and marked as such), plus connectors, antenna, and mapping to firmware

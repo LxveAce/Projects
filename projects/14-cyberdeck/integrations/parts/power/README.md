@@ -1,13 +1,13 @@
 # Power System (Cyberdeck Integration)
 
-> **Part of:** [Project 14 — The Cyberdeck](../../../README.md) · **Integrations index:** [integrations/](../../README.md)
+> [Project 14. The cyberdeck](../../../README.md) · [All integrations](../../README.md)
 > **Source reference (all options):** [deck README §5 Power](../../../README.md) · [§8 Connectivity & Switching](../../../README.md)
-> **Deck role:** Single-battery power distribution + per-device switching for the whole rig
+> One battery powers the deck. Each device has its own switch.
 > **Status:** Ready to build (power bank, hub, and switches in inventory)
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -31,7 +31,7 @@
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - **Anker 347** power bank — 25,600mAh, 30W (USB-C PD + USB-A)
 - **Powered 7-port USB hub** (strip the enclosure, mount the bare PCB)
@@ -43,7 +43,7 @@
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Battery + hub
 
@@ -113,7 +113,7 @@ Confirm Pi 5 and Panda stay present regardless of any switch.
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **Two rails from one bank:** USB-C PD carries the Pi 5; USB-A carries the hub (everything
   else). Don't move the Pi onto the hub — it needs the dedicated PD feed.
@@ -126,7 +126,7 @@ Confirm Pi 5 and Panda stay present regardless of any switch.
 - **Stealth profile:** "MAIN only" cuts all ESP32 power, so the deck emits no ESP32 RF — the
   low-draw, RF-quiet profile referenced across the radio guides.
 
-## Standalone Mode
+## Standalone mode
 
 Not applicable as a standalone tool — this subsystem **is** the power for the rig. It produces
 no scan data of its own; it just delivers a clean 5V (and a 12V fan rail) to the Pi 5, the
@@ -169,7 +169,7 @@ Set up at a park bench, campsite, rooftop, car dashboard. Deck runs in wardrivin
 
 ---
 
-## Source / Upstream
+## Source / upstream
 
 - Deck power design: [deck README §5 Power System](../../../README.md) and
   [§8 Connectivity & Switching](../../../README.md) (USB hub architecture, per-device

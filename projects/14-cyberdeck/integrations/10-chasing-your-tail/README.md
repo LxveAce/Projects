@@ -1,13 +1,13 @@
 # Chasing Your Tail (NG) — Cyberdeck Integration
 
-> **Part of:** [Project 14 — The Cyberdeck](../../README.md) · **Integrations index:** [integrations/](../README.md)
-> **Full reference (all options):** [projects/10-chasing-your-tail](../../../10-chasing-your-tail/)
+> [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
+> See all the options in [projects/10-chasing-your-tail](../../../10-chasing-your-tail/)
 > **Deck role:** Tail detection — flags AirTag/Tile/SmartTag/devices that follow you over time
 > **Status:** Ready to build (shares Gold #3 + GPS, both in inventory)
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -30,7 +30,7 @@
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - **Gold #3 already flashed and wired** per the [BLE Detection guide](../08-ble-detection/) — this is the prerequisite
 - Pi 5 8GB brain (already the deck's brain — [pi5-brain part](../parts/pi5-brain/))
@@ -40,7 +40,7 @@
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Flash & wire Gold #3 — see the BLE guide
 
@@ -101,7 +101,7 @@ python3 surveillance_analyzer.py --demo   # canned Phoenix coords, proves the pi
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **No radio of its own:** CYT-NG is pure Pi-side software. It consumes Gold #3's BLE stream
   (the same data [BLE Detection](../08-ble-detection/) uses) plus `gpsd` — zero extra RF, zero
@@ -117,7 +117,7 @@ python3 surveillance_analyzer.py --demo   # canned Phoenix coords, proves the pi
   persistently follows you — it does not decode Apple FindMy / SmartTag / Tile specifically.
   For protocol-level AirTag ID, pair with AirGuard on a phone (see source guide).
 
-## Standalone Mode
+## Standalone mode
 
 Out of the deck, CYT-NG is just the upstream project: a Raspberry Pi running Kismet + a
 monitor-mode Wi-Fi adapter + a USB GPS, with the Python correlation engine on top. The deck
@@ -126,7 +126,7 @@ nothing is soldered in or deck-specific. Pull the Pi (or just the repo + a GPS d
 runs anywhere. See the [full source guide](../../../10-chasing-your-tail/) for the from-scratch
 standalone build (Kismet install, Wi-Fi adapter monitor mode, GUI usage).
 
-## Source / Upstream
+## Source / upstream
 
 - Upstream software: [ArgeliusLabs/Chasing-Your-Tail-NG](https://github.com/ArgeliusLabs/Chasing-Your-Tail-NG) (Matt Edmondson, MIT)
 - Full write-up, usage, limitations, alternatives: [projects/10-chasing-your-tail](../../../10-chasing-your-tail/)

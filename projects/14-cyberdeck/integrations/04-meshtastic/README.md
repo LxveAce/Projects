@@ -1,13 +1,13 @@
 # Meshtastic (Cyberdeck Integration)
 
-> **Part of:** [Project 14 — The Cyberdeck](../../README.md) · **Integrations index:** [integrations/](../README.md)
-> **Full reference (all options):** [projects/04-meshtastic](../../../04-meshtastic/)
+> [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
+> See all the options in [projects/04-meshtastic](../../../04-meshtastic/)
 > **Deck role:** Off-grid encrypted mesh node (915 MHz LoRa)
 > **Status:** Troubleshooting — node not detected over USB (driver / cable). See [Verify](#3-verify) for the fix.
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -21,9 +21,9 @@
 | **Power** | Powered USB hub, gated by toggle **SW4** |
 | **Control** | Pi 5 over serial (115200) via the `meshtastic` Python SDK |
 
-> **Why the Heltec V3:** it's the only LoRa board in the inventory, purpose-built for Meshtastic
-> with first-class firmware support, an SX1262 radio, and a built-in OLED — so it shows node
-> status standalone with no extra display wired into the deck.
+> I picked the Heltec V3 because it's the only LoRa board I have. It's built for Meshtastic
+> and has good firmware support. The SX1262 radio and OLED are on the board, so I can
+> read the node status without wiring a separate screen.
 
 > **Critical:** **attach the 915 MHz antenna to SMA bulkhead #4 BEFORE powering on / transmitting.**
 > Keying the LoRa radio with no antenna can permanently damage the SX1262 chip.
@@ -33,7 +33,7 @@
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - Heltec LoRa V3 (Meshnology N30, ESP32-S3 + SX1262, 915 MHz) — from the [INVENTORY](../../../../INVENTORY.md)
 - 915 MHz LoRa antenna 3 dBi #1 + IPEX pigtail → SMA bulkhead #4
@@ -43,7 +43,7 @@
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Flash the firmware
 
@@ -91,7 +91,7 @@ The onboard OLED should also show the node screen once powered via SW4.
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **USB/serial budget:** consumes one powered-hub port; Pi reads it at `/dev/ttyUSB0` (115200).
 - **Band isolation:** owns **915 MHz** only — completely separate from the 2.4/5.8 GHz radios,
@@ -104,14 +104,14 @@ The onboard OLED should also show the node screen once powered via SW4.
 - **Power modes:** SW4 fully cuts Meshtastic power for the "stealth" / low-draw profiles — zero
   915 MHz emission when off.
 
-## Standalone Mode
+## Standalone mode
 
 Flip **SW4** on with the Pi off and the Heltec V3 runs Meshtastic entirely on its own — onboard
 OLED for status, BLE pairing to the Meshtastic phone app (Android/iOS) for config and messaging
 (headless PIN default **123456** — change it). Pull the board out of the deck and it's the same
 node on a bench. Nothing about the deck wiring is required for it to mesh.
 
-## Source / Upstream
+## Source / upstream
 
 - Upstream / flasher: [meshtastic.org](https://meshtastic.org/) · [flasher.meshtastic.org](https://flasher.meshtastic.org/)
 - Full options, hardware list, channels/encryption, range, troubleshooting: [projects/04-meshtastic](../../../04-meshtastic/)

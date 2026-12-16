@@ -20,7 +20,7 @@ I want **Cyber Controller (CyberC)** to coordinate the firmware running on each 
 
 ---
 
-## 2. Where we actually are (v1.1.0, honest baseline)
+## 2. What shipped in v1.1.0
 
 What works **today**, validated this cycle on real hardware:
 
@@ -44,22 +44,22 @@ chassis, and the appearance-affecting small-screen UI adaptations (deferred, own
 
 ---
 
-## 3. The three pillars
+## 3. How the parts work together
 
-### Pillar A — Cyber Controller (the orchestration brain)
+### A. Cyber Controller
 The intent layer. Its job is to make N dissimilar radios feel like one. The architecture that gets
 us there is already seeded: a verb registry (`BROADCAST_CAPABILITIES`), per-protocol command maps,
 a convergent `TargetPool`, and an `AutoRouter` for cross-device reactions (one board sees a target →
 another board acts). The trajectory is **more verbs, more protocols, smarter convergence** — not a
 rewrite.
 
-### Pillar B — The cyberdeck (the body)
+### B. The cyberdeck
 A Pi-class brain + a powered USB fabric + a multi-variant ESP32/BW16 radio fleet + displays + power +
 antennas, each board pinned to the firmware it's best at (see `FIRMWARE-DEVICE-SPECIALTIES.md`). The
 deck is what turns "a pile of dev boards on a desk" into a field instrument. `CYBERDECK-V2-
 ARCHITECTURE.md` already maps board→role; the build guide phases the physical assembly.
 
-### Pillar C — The firmware fleet (the muscle)
+### C. Firmware on each board
 Marauder / GhostESP / Bruce / ESP32-DIV / HaleHound / BW16 Vampire / Meshtastic / Flock-You /
 OUI-Spy / Sky-Spy / AirTag / Minigotchi / Flipper (Momentum/Unleashed) / RayHunter / Pwnagotchi /
 RaspyJack / Kali-ARM. Each is a specialist; CyberC is the conductor. Capabilities are **labeled and
@@ -68,7 +68,7 @@ and confirmations, not by crippling the hardware.
 
 ---
 
-## 4. Roadmap by horizon
+## 4. Build plans
 
 ### Horizon 1 — "The deck powers on" (next)
 - **Bring up the Pi as the core.** Put CyberC on the Pi, drive the radio fleet from it over the USB
@@ -99,7 +99,7 @@ and confirmations, not by crippling the hardware.
 
 ---
 
-## 5. Operating principles (carried from how this was built)
+## 5. How I check changes
 
 1. **Reliability/lawfulness first.** Capabilities are retained but labeled; broadband jamming stays
    excluded (47 U.S.C. §333 / FCC). Dangerous RF is framed as authorized-lab-only.
@@ -109,11 +109,11 @@ and confirmations, not by crippling the hardware.
    before being written down; firmware paths are validated on real boards before being claimed.
 4. **Small, tested, self-merged PRs.** Every change ships green with a regression test; the history
    stays readable.
-5. **Breadth is the product.** The deck wins by running *everything* well, orchestrated simply.
+5. I want to run all the tools on the deck reliably and keep the controls simple.
 
 ---
 
-## 6. Open decisions for the owner
+## 6. What I still need to decide
 
 - **Pi connection + role split:** is the Pi the sole brain, or a brain + a dedicated Kismet/Panda
   host? How does it attach (LAN / USB-ether gadget / direct)?

@@ -1,13 +1,13 @@
-# Case Prep — Pelican 1300 NF Chassis (Drill / Seal / Mount)
+# Drill and seal the Pelican 1300 NF for mounting
 
-> **Part of:** [Project 14 — The Cyberdeck](../../../README.md) · **Integrations index:** [integrations/](../../README.md)
-> **Full reference (all options):** [projects/14-cyberdeck README §3, §10, Phases 2–3](../../../README.md)
-> **Deck role:** The bare chassis — every penetration and mounting plate the other parts depend on
+> [Project 14. The cyberdeck](../../../README.md) · [All integrations](../../README.md)
+> See all the options in [projects/14-cyberdeck README §3, §10, Phases 2–3](../../../README.md)
+> The case needs holes and mounting plates before the other parts will fit.
 > **Status:** First physical build step (do this before any board goes in)
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -30,7 +30,7 @@
 
 ---
 
-## What You Need
+## What you need
 
 - Pelican **1300 NF** case (IP67)
 - 3 mm clear acrylic sheet (~$5–8) — yields both plates
@@ -50,7 +50,7 @@
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Mark and drill all holes
 
@@ -118,7 +118,7 @@ Two plates, both from the one 3 mm sheet:
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 I mark out the holes and mounting plates here. The other guides cover the parts that fit them.
 
@@ -135,15 +135,11 @@ I mark out the holes and mounting plates here. The other guides cover the parts 
 - **Seal discipline:** any guide that adds a *new* penetration later must re-seal with marine
   silicone and re-cure 24 h, or the IP67 rating is lost.
 
-## Standalone Mode
+## Standalone mode
 
-**N/A.** This is the chassis-prep step, not a runnable subsystem — there's no board or
-firmware to run on its own. The "standalone" payoff is structural: a sealed, drilled, plated
-Pelican 1300 that every other part guide drops into. It is a hard dependency for the
-[antennas](../antennas/), [cooling](../cooling/), [power](../power/), and [displays](../displays/)
-guides — do this first.
+There's no board or firmware to test here. Finish drilling and sealing the Pelican 1300 and fitting the plates before starting the [antennas](../antennas/), [cooling](../cooling/), [power](../power/) and [displays](../displays/) guides.
 
-## Source / Upstream
+## Source / upstream
 
 - Case + mounting decisions: [Project 14 README — §3 Form Factor, §10 Modularity, Build Phases 2–3](../../../README.md)
 - Exact parts: [INVENTORY.md](../../../../../INVENTORY.md)

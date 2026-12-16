@@ -1,13 +1,12 @@
-# Dashboard — Flask + SocketIO Kiosk (Cyberdeck Part)
+# Cyberdeck dashboard with Flask and SocketIO
 
-> **Part of:** [Project 14 — The Cyberdeck](../../../README.md) · **Integrations index:** [integrations/](../../README.md)
+> [Project 14. The cyberdeck](../../../README.md) · [All integrations](../../README.md)
 > **Full reference (all options):** [deck README §11 Software Integration](../../../README.md)
-> **Deck role:** The central hub UI — aggregates every board onto the 7" screen
-> **Status:** Designed, not yet coded — scaffold + protocol reference below make it buildable
+> I want to see all the boards on the 7" screen.
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -28,7 +27,7 @@
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - Raspberry Pi 5 8GB — the [pi5-brain](../pi5-brain/), running Kali (always on)
 - Hosyond 7" DSI Touchscreen — the kiosk display, see [displays](../displays/)
@@ -45,7 +44,7 @@ No new hardware — the dashboard is software glue over boards already in the de
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Install the dependencies
 
@@ -163,7 +162,7 @@ should all go live. A board left off should show a dead card, not a stack trace.
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **It's the hub every board feeds.** This part has no radio of its own — it aggregates the
   others. Each feeding board's own guide documents its serial/REST output; this guide consumes it:
@@ -180,7 +179,7 @@ should all go live. A board left off should show a dead card, not a stack trace.
 - **Marauder/Flock overlap:** because Marauder carries `sniffbt -t flock`, the WiFi-Marauder and
   BLE-Flock tabs can both source from Gold #1 if Gold #2 is dropped.
 
-## Standalone Mode
+## Standalone mode
 
 The dashboard is plain Python + Flask — it runs on **any Pi or Linux box** with the data sources
 reachable. Point each reader at whatever serial ports / hosts exist (`localhost:2501` Kismet,
@@ -188,7 +187,7 @@ reachable. Point each reader at whatever serial ports / hosts exist (`localhost:
 `http://<host>:5000` from any device on the network instead of the kiosk. Nothing ties it to the
 Pelican build; pull it onto a laptop for bench testing and it works the same.
 
-## Source / Upstream
+## Source / upstream
 
 - [ESP32 Marauder Web GUI](https://github.com/Pranav-V-20/ESP32-Marauder-Web-GUI) — browser Marauder control via Web Serial (UI reference)
 - [python-kismet-rest](https://github.com/kismetwireless/python-kismet-rest) — official Kismet REST API wrapper

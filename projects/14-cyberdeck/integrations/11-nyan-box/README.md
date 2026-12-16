@@ -1,13 +1,13 @@
 # NyanBOX (Cyberdeck Integration)
 
-> **Part of:** [Project 14 — The Cyberdeck](../../README.md) · **Integrations index:** [integrations/](../README.md)
-> **Full reference (all tools):** [projects/11-nyan-box](../../../11-nyan-box/)
+> [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
+> See all the tools in [projects/11-nyan-box](../../../11-nyan-box/)
 > **Deck role:** Pre-built portable 2.4 GHz pentest toolkit — handheld companion
-> **Status:** In Transit (ordered, awaiting delivery)
+> I've ordered the kit and I'm waiting for it to arrive.
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -30,7 +30,7 @@
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - NyanBOX Complete Kit — fully assembled device + carrying case (In Transit)
 - The kit's own 4× 2.4 GHz antennas (included in box)
@@ -42,7 +42,7 @@
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Flash / Set up (on arrival)
 
@@ -76,7 +76,7 @@
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **USB/serial budget:** consumes **zero** Pi serial ports — it does not feed the Pi. It only borrows a deck USB port for *charging*, drawing nothing from the serial plumbing.
 - **No bulkhead conflict:** uses its own 4 antennas; claims **no** SMA bulkhead (#1–#5 all stay assigned to the bolted-in radios).
@@ -84,7 +84,7 @@
 - **Tool overlap with bolted-in radios:** NyanBOX duplicates a lot of the deck's 2.4 GHz coverage on purpose — it carries its own WiFi deauth/Evil Portal (vs [Marauder on Gold #1](../01-esp32-marauder/)), Flock + Drone RemoteID detection (vs [Flock on Gold #2](../06-flock-drone-detection/)), and AirTag/SmartTag/Tile + Flipper detection (vs [BLE/Chasing-Your-Tail on Gold #3](../08-ble-detection/)). That overlap is the point: it's the handheld backup that works when the deck is closed.
 - **Battery:** all-day runtime off its LiPo; the deck USB is for top-ups, not a hard dependency.
 
-## Standalone Mode
+## Standalone mode
 
 NyanBOX **is** standalone by default — it is a companion device, not a deck subsystem. Lift
 it out of the foam bay and it runs entirely on its own ESP32, OLED, antennas, and battery
@@ -92,7 +92,7 @@ with full menu-driven access to every tool. The deck adds nothing but a charging
 place to stash it; remove it and the deck is unaffected, and remove the deck and NyanBOX is
 unaffected.
 
-## Source / Upstream
+## Source / upstream
 
 - Upstream firmware / source: [github.com/jbohack/nyanBOX](https://github.com/jbohack/nyanBOX)
 - Official site / web flasher: [nyandevices.com](https://nyandevices.com/) · [nyandevices.com/flasher](https://nyandevices.com/flasher/)

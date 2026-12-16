@@ -1,13 +1,12 @@
 # Displays (Cyberdeck Integration)
 
-> **Part of:** [Project 14 — The Cyberdeck](../../../README.md) · **Integrations index:** [integrations/](../../README.md)
+> [Project 14. The cyberdeck](../../../README.md) · [All integrations](../../README.md)
 > **Source (full strategy):** deck README [Section 7 — Display Strategy](../../../README.md)
-> **Deck role:** All visual output — one primary touchscreen + four dedicated status screens
-> **Status:** Ready to build (all 5 displays in inventory)
+> I have all 5 displays ready to install. One is the main touchscreen and the other four show status.
 
 ---
 
-## The Decision
+## What I picked
 
 Five displays, each tied to the subsystem it serves. Nothing shares a screen by accident —
 every interactive board has its own output.
@@ -31,7 +30,7 @@ every interactive board has its own output.
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - Hosyond 7" DSI Touchscreen, 800×480 — [INVENTORY.md](../../../../../INVENTORY.md)
 - Pi 5 DSI Cable, **22-pin → 15-pin** adapter (~$8)
@@ -49,7 +48,7 @@ The two CYDs are flashed/configured as part of their own subsystem guides — se
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Mount and route the 7" DSI (in the lid)
 
@@ -105,7 +104,7 @@ i2cdetect -y 1
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **7" DSI is the only Pi-driven graphical screen** — it runs the
   [dashboard](../dashboard/) (Flask + SocketIO in Chromium kiosk) that aggregates Kismet,
@@ -122,7 +121,7 @@ i2cdetect -y 1
 - **Power gating:** give each CYD its own inline toggle on its hub port (the OLED/7" live on the
   always-on Pi 5; the Heltec OLED follows SW4 with its board).
 
-## Standalone Mode
+## Standalone mode
 
 Each CYD is a self-contained ESP32 + screen, so it works with the Pi off (and without any Gold
 board). Power CYD #1 and it runs the full Marauder touch GUI on its own; power CYD #2 and it
@@ -131,7 +130,7 @@ standalone the same way. Only the 7" DSI and the 2.42" OLED require the Pi 5 —
 brain's screens (and the 7" is where a *headless* Gold board's output actually shows up, via the
 [dashboard](../dashboard/)).
 
-## Source / Upstream
+## Source / upstream
 
 - Deck display strategy (the 5-display plan, roles, connections): deck README
   [Section 7](../../../README.md)

@@ -1,13 +1,13 @@
-# Pi 5 Brain (Cyberdeck Integration)
+# The Raspberry Pi 5 in my cyberdeck
 
-> **Part of:** [Project 14 — The Cyberdeck](../../../README.md) · **Integrations index:** [integrations/](../../README.md)
-> **Source of truth:** the deck [README](../../../README.md) (Section 11 — Software Integration)
-> **Deck role:** The brain — runs Kismet, the dashboard, `gpsd`, and opens serial to every ESP32
+> [Project 14. The cyberdeck](../../../README.md) · [All integrations](../../README.md)
+> See section 11 of the deck [README](../../../README.md) for software integration.
+> The Pi runs Kismet, the dashboard and `gpsd`. It also handles the serial connections to the ESP32 boards.
 > **Status:** Ready to build (Pi 5 + 128 GB SD in inventory)
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -33,7 +33,7 @@
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - Raspberry Pi 5 8GB — from the CanaKit kit ([INVENTORY.md](../../../../../INVENTORY.md))
 - 128 GB micro SD card (Kali OS + Kismet data)
@@ -48,7 +48,7 @@
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Flash Kali
 
@@ -97,7 +97,7 @@ All ESP32 serial links open at **115200 baud** (`screen /dev/ttyUSB0 115200`).
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **Kismet:** the brain runs the primary [Kismet wardriving](../../07-kismet-wardriving/) stack —
   Panda PAU0F on USB 3.0 #1, RT5370 (secondary monitor) through the hub. Kismet REST API at
@@ -114,14 +114,14 @@ All ESP32 serial links open at **115200 baud** (`screen /dev/ttyUSB0 115200`).
   [Anker 347](../power/) — it is *not* on a per-device toggle switch.
 - **GPIO headroom:** only 3-4 pins used; 22+ free for future sensors/LEDs/buzzer, no expander.
 
-## Standalone Mode
+## Standalone mode
 
 Pull the SD (or the whole Pi) out of the deck and it is just a Kali Raspberry Pi 5 — boot it on any
 HDMI/DSI display with a keyboard and run Kismet, the dashboard, `gpsd`, and serial tools exactly the
 same way. Nothing in the deck wiring is required; the USB/GPIO map above is the only thing that
 changes when it goes back into the case.
 
-## Source / Upstream
+## Source / upstream
 
 - Kali ARM images: [kali.org/get-kali](https://www.kali.org/get-kali/) (Raspberry Pi 5 image)
 - Full deck software spec: [Project 14 README — Section 11](../../../README.md)

@@ -1,9 +1,9 @@
 # Project 15: ESP32-DIV — Open-Source Multi-Band Wireless Toolkit
 
-> **Status:** Evaluating / To Build
+> I'm still deciding whether to build one.
 > **Upstream:** [cifertech/esp32-div](https://github.com/cifertech/esp32-div) (MIT) · [cifertech.net](https://cifertech.net)
-> **What it is:** A handheld, touchscreen ESP32-S3 multitool that puts Wi-Fi, Bluetooth, 2.4 GHz,
-> Sub-GHz, IR, and RFID/NFC on one board — think "open-source DIY Flipper + Marauder."
+> The handheld ESP32-S3 board has a touchscreen and supports Wi-Fi, Bluetooth,
+> 2.4 GHz, Sub-GHz, IR and RFID/NFC. It reminds me of a DIY, open-source mix of Flipper and Marauder.
 
 ---
 

@@ -4,46 +4,46 @@ I matched each project to the parts on hand, using Cyber Controller v1.1.0 and t
 See `CYBERDECK-V2-ARCHITECTURE.md` (board→role), `BUILD-GUIDE-STEP-BY-STEP.md` (assembly),
 `FIRMWARE-DEVICE-SPECIALTIES.md` (per-firmware fit), and `VISION-ROADMAP.md` (design goals).
 
-Status legend: ✅ have it · 🟡 partial / verify qty · ⏳ still shipping · 🔌 needs assembly/flash
+“On hand” and the check marks show what I had. Yellow means I needed to check the quantity or had only part of the order. The hourglass marks orders in transit and the plug marks parts awaiting assembly or flashing.
 
 ---
 
-## 1. Inventory snapshot (reconciled from order screenshots, June 2026)
+## 1. What I had in June 2026
 
-> Quantities from screenshots may be off by one — treat as a checklist to confirm, not gospel.
+> I counted parts from order screenshots, so a quantity may be off by one. Check the count against the parts on hand.
 
 ### Compute / SBC core
-- ✅ **Raspberry Pi 5 (CanaKit Starter Kit, 8GB)** + a 2nd **Pi 5 8GB w/ Active Case** — the starter kit should include the **official 27 W USB-C PSU** (critical for Pi 5) + active cooler.
-- ✅ **PiSugar S 1200 mAh UPS** (Pwnagotchi power module, Pi Zero class)
-- ✅ **Cable Matters USB→Ethernet adapter** · ✅ JSAUX Micro-HDMI→HDMI (Pi 5)
+- On hand · **Raspberry Pi 5 (CanaKit Starter Kit, 8GB)** + a 2nd **Pi 5 8GB w/ Active Case** — the starter kit should include the **official 27 W USB-C PSU** (critical for Pi 5) + active cooler.
+- On hand · **PiSugar S 1200 mAh UPS** (Pwnagotchi power module, Pi Zero class)
+- On hand · **Cable Matters USB→Ethernet adapter** · JSAUX Micro-HDMI→HDMI (Pi 5)
 
 ### ESP32 / microcontroller fleet
-- ✅ ESP-WROOM-32 dev boards (multipack) · ✅ 3-pack **Lonely Binary ESP32 Gold** · ✅ 5-pack ESP32 (CP2102, ext. antenna) · ✅ KEDIKU 5-pack ESP32+OLED
-- ✅ 3-pack **Lonely Binary ESP32-S2 mini** · ✅ **LILYGO T-Display-S3** · ✅ ELEGOO ESP32 480×480 touch · ✅ **ESP32-C5** (dual-band WiFi-6)
-- ✅ **3× BW16 / RTL8720DB** (DC Buying) · ✅ **Heltec LoRa V3** (Meshtastic) + Heltec V4 case
+- On hand · ESP-WROOM-32 dev boards (multipack) · 3-pack **Lonely Binary ESP32 Gold** · 5-pack ESP32 (CP2102, ext. antenna) · KEDIKU 5-pack ESP32+OLED
+- On hand · 3-pack **Lonely Binary ESP32-S2 mini** · **LILYGO T-Display-S3** · ELEGOO ESP32 480×480 touch · **ESP32-C5** (dual-band WiFi-6)
+- On hand · **3× BW16 / RTL8720DB** (DC Buying) · **Heltec LoRa V3** (Meshtastic) + Heltec V4 case
 - ✅ **Elecrow Emensta PCBs**: ESP32-RF, ESP32-RF_Ebyte, **WiFiX DIY-PCB**, **C3Mini-RF**
 
 ### Radios / sensors
 - ✅ **nRF24L01+ modules — plenty** (HiLetGo + Hosyond 6-pack w/ antenna + Elecrow) → covers BlueJammer's "up to 4"
 - ⏳ **2× CC1101** (315/433/868/915 MHz + SMA) — **arriving ~June 23–30** → the sub-GHz radio for **FreqFoxRF**
-- ✅ **PN532 NFC/RFID module** (HiLetgo)
+- On hand · **PN532 NFC/RFID module** (HiLetgo)
 - ✅ **OLEDs** — Hosyond 3× 1.3" SH1106 128×64 (BlueJammer/FreqFox display)
 
 ### Displays
-- ✅ Pi: **7" DSI 800×480 capacitive** (Hosyond) · **5" Elecrow resistive 800×480** · **1.44" SPI HAT w/ joystick** (RaspyJack) · **2.13" e-ink HAT**
-- ✅ ESP: 2.8" CYD (ESP-WROOM-32 240×320) · 4" ILI9488 · 4" ST7796 · T-Display-S3
+- On hand · Pi: **7" DSI 800×480 capacitive** (Hosyond) · **5" Elecrow resistive 800×480** · **1.44" SPI HAT w/ joystick** (RaspyJack) · **2.13" e-ink HAT**
+- On hand · ESP: 2.8" CYD (ESP-WROOM-32 240×320) · 4" ILI9488 · 4" ST7796 · T-Display-S3
 
 ### Antennas / RF accessories
 - ✅ **Panda PAU0F AXE3000 tri-band USB WiFi** → **monitor-mode/Kismet on the Pi** (fills the Kali-Pi5 "no Nexmon" gap!) · ✅ extra USB WiFi dongle
-- ✅ U.FL/SMA: DIYmall 2.4G U.FL · Meshtastic long-range (U.FL) · Bingfu short · Eightwood RP-SMA 3-pack · Boobrie RP-SMA · **Rydocyee U.FL→SMA pigtails**
+- On hand · U.FL/SMA: DIYmall 2.4G U.FL · Meshtastic long-range (U.FL) · Bingfu short · Eightwood RP-SMA 3-pack · Boobrie RP-SMA · **Rydocyee U.FL→SMA pigtails**
 
 ### Network / IMSI
-- ✅ **Orbic Speed RC400L 4G LTE hotspot** → **RayHunter** IMSI-catcher detector target
+- On hand · **Orbic Speed RC400L 4G LTE hotspot** → **RayHunter** IMSI-catcher detector target
 
 ### Power / storage / tools
-- ✅ EEMB LiPo ×2 · SunFounder BreadVolt PSU · ✅ 128 GB µSD multipack + KIOXION 10× 16 GB + INLAND USB drives + SD cases
+- On hand · EEMB LiPo ×2 · SunFounder BreadVolt PSU · 128 GB µSD multipack + KIOXION 10× 16 GB + INLAND USB drives + SD cases
 - ✅ **Fluke 17B+ DMM** · soldering pad · Kapton tape · header/jumper kits · ELEGOO breadboards · **ALLECIN cap kit (has the 10 µF BlueJammer brownout caps)** · buzzer
-- ✅ Input: **ProtoArc foldable keyboard+touchpad** · **Rii K06 mini BT keyboard (IR learning)**
+- On hand · Input: **ProtoArc foldable keyboard+touchpad** · **Rii K06 mini BT keyboard (IR learning)**
 
 **Bottom line:** the deck is ~95% sourced. The only project-critical part still in transit is the **CC1101 (FreqFoxRF), ~Jun 23–30.** Everything else can be built now.
 

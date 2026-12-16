@@ -409,13 +409,15 @@ Every major firmware project (Marauder, GhostESP, Bruce) includes disclaimers st
 
 ---
 
-## 10. Best-Fit Hardware from Your Inventory
+<a id="10-best-fit-hardware-from-your-inventory"></a>
+
+## 10. Parts from my inventory
 
 ### Status: Ready to Use -- No Dedicated Hardware Needed
 
 ESP Terminator is a **web-based tool** that runs in your browser (Chrome/Edge). It communicates with ESP32 boards via USB Web Serial API. No dedicated ESP32 board or hardware build is required.
 
-### How It Works with Your Setup
+### My setup
 
 1. Open [espterminator.com](https://espterminator.com) in Chrome/Edge
 2. Connect any ESP32 board from your inventory via USB

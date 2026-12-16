@@ -1,13 +1,13 @@
 # Flipper Zero — Cyberdeck Integration
 
-> **Part of:** [Project 14 — The Cyberdeck](../../README.md) · **Integrations index:** [integrations/](../README.md)
-> **Full reference (all options):** [projects/02-flipper-zero](../../../02-flipper-zero/)
+> [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
+> See all the options in [projects/02-flipper-zero](../../../02-flipper-zero/)
 > **Deck role:** Handheld sub-GHz / RFID / NFC / IR companion
-> **Status:** Not yet purchased (~$170) — docks/charges via deck USB, not chassis-mounted
+> I haven't bought the Flipper yet (~$170). It'll dock and charge over USB outside the case.
 
 ---
 
-## The Decision
+## What I picked
 
 | Question | Choice for the deck |
 |----------|---------------------|
@@ -31,7 +31,7 @@
 
 ---
 
-## What You Need
+## What you need
 
 - **Flipper Zero** (~$169) — from [flipper.net](https://flipper.net/products/flipper-zero) or an
   [authorized reseller](https://flipper.net/pages/resellers). Not Amazon/eBay (counterfeit/seizure risk).
@@ -42,7 +42,7 @@
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Flash / set up the Flipper
 
@@ -80,7 +80,7 @@
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **No board/antenna/switch slot.** Unlike Gold #1–#3, the Flipper is **not** in the
   [master wiring table](../README.md) — it owns no SW toggle and no SMA bulkhead. It docks via USB.
@@ -92,14 +92,14 @@
 - **Stealth profile:** with no fixed RF tie-in, the Flipper can be pulled entirely for the deck's
   low-emission profiles — undock it and the deck's RF footprint is unchanged.
 
-## Standalone Mode
+## Standalone mode
 
 The Flipper Zero is **inherently standalone** — it's a self-contained handheld with its own
 screen, D-pad, battery, and SD card. Undock it from the deck and every function (sub-GHz, NFC,
 RFID, IR, iButton, BadUSB) works in the hand with zero deck dependency. The deck is just a
 charge dock and an occasional Pi 5 file/CLI bridge; pull it out and it loses nothing.
 
-## Source / Upstream
+## Source / upstream
 
 - Momentum firmware: [momentum-fw.dev](https://momentum-fw.dev/) · [Next-Flip/Momentum-Firmware](https://github.com/Next-Flip/Momentum-Firmware)
 - Add-on board: [AWOK Dynamics Dual C5 Touch](https://awokdynamics.com/products/dual-c5-touch)

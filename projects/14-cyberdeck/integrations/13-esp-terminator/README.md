@@ -1,13 +1,13 @@
 # ESP Terminator — Cyberdeck Integration
 
-> **Part of:** [Project 14 — The Cyberdeck](../../README.md) · **Integrations index:** [integrations/](../README.md)
-> **Full reference (all options):** [projects/13-esp-terminator](../../../13-esp-terminator/)
+> [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
+> See all the options in [projects/13-esp-terminator](../../../13-esp-terminator/)
 > **Deck role:** The flashing tool — loads firmware onto every ESP32 board in the deck
 > **Status:** Ready to use (browser web tool, no hardware to build)
 
 ---
 
-## The Decision
+## What I picked
 
 ESP Terminator isn't a board in the deck — it's the **web flasher** you point at each ESP32
 board to load the right firmware. This guide is the deck's "how to flash the boards" hub:
@@ -29,7 +29,7 @@ one general flashing flow, then the exact firmware that goes on each board.
 
 ---
 
-## What You Need (from the repo inventory)
+## Parts from my inventory
 
 - A PC running **Chrome or Edge** (the deck's Pi 5 can also do it, or any laptop)
 - The right USB-serial driver for the board — the **Gold boards use a CH340** ([WCH driver](http://www.wch-ic.com/downloads/CH341SER_EXE.html)); some other boards use **CP210x** ([Silicon Labs](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)). Reboot after install.
@@ -40,7 +40,7 @@ one general flashing flow, then the exact firmware that goes on each board.
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. General flashing flow (any ESP32)
 
@@ -85,7 +85,7 @@ screen /dev/ttyUSB0 115200     # confirm the new firmware banner / prompt
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **No deck slot, no power, no antenna, no display** — ESP Terminator lives on a PC/browser,
   not in the chassis. It consumes nothing from the [power](../parts/power/) or
@@ -98,14 +98,14 @@ screen /dev/ttyUSB0 115200     # confirm the new firmware banner / prompt
   (CH340 for the Gold boards) is what the [Pi 5 brain](../parts/pi5-brain/) uses to read those
   boards at `/dev/ttyUSBx` — Linux/Kali has CH340 + CP210x built in, so they enumerate automatically.
 
-## Standalone Mode
+## Standalone mode
 
 ESP Terminator flashes **any** ESP32 — deck board or not. Point it at a bench CYD, an AWOK
 board, a generic WROOM dev board, or a Flipper Zero WiFi dev board and it loads Marauder,
 GhostESP, Bruce, M5Launcher, and more. Nothing about it is deck-specific; the deck just uses
 it for the five boards above.
 
-## Source / Upstream
+## Source / upstream
 
 - Web flasher: [espterminator.com](https://espterminator.com/) (by [dagnazty](https://github.com/dagnazty))
 - Marauder firmware update wiki: [justcallmekoko/ESP32Marauder — update-firmware](https://github.com/justcallmekoko/ESP32Marauder/wiki/update-firmware)

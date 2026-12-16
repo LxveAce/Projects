@@ -1,13 +1,13 @@
 # RF Interference Detection + nRF24 Research — Cyberdeck Integration
 
-> **Part of:** [Project 14 — The Cyberdeck](../../README.md) · **Integrations index:** [integrations/](../README.md)
-> **Full reference:** [projects/16-bluejammer](../../../16-bluejammer/)
+> [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
+> See [projects/16-bluejammer](../../../16-bluejammer/)
 > **Deck role:** The **lawful, defensive** side of the BlueJammer threat model
 > **Status:** Optional add — needs one nRF24 module
 
 ---
 
-## The Decision
+## What I picked
 
 The deck **does not carry a jammer** — operating one is illegal (see below). What it integrates
 instead is the **blue-team counterpart**: detect when *you* are being jammed, and do passive 2.4 GHz
@@ -28,7 +28,7 @@ research, using an **nRF24L01+** radio in **receive-only** mode.
 
 ---
 
-## What You Need
+## What you need
 
 - **NRF24L01+ PA/LNA** module (+ a 3.3 V base adapter / 10 µF decoupling cap — these modules are
   power-noise sensitive).
@@ -37,7 +37,7 @@ research, using an **nRF24L01+** radio in **receive-only** mode.
 
 ---
 
-## Get It Running
+## Get it running
 
 ### 1. Wire the nRF24 to the ESP32 (SPI)
 Typical mapping (the firmware defines exact pins — match it):
@@ -68,7 +68,7 @@ Typical mapping (the firmware defines exact pins — match it):
 
 ---
 
-## Cyberdeck Compatibility Notes
+## Cyberdeck compatibility notes
 
 - **Pure RX — lawful.** This extends the deck's existing detection posture: deauth detection
   (Marauder `sniffdeauth`), [Drone RemoteID detection](../06-flock-drone-detection/), and
@@ -78,12 +78,12 @@ Typical mapping (the firmware defines exact pins — match it):
 - **Overlap:** the [ESP32-DIV](../15-esp32-div/) 2.4 GHz Scanner covers the detection view too; this
   is the dedicated/always-on + Mousejack option.
 
-## Standalone Mode
+## Standalone mode
 
 Runs on any ESP32 + nRF24 on a bench — a self-contained 2.4 GHz interference monitor / Mousejack
 research rig, independent of the deck.
 
-## Source / Upstream
+## Source / upstream
 
 - Threat model / reference: [projects/16-bluejammer](../../../16-bluejammer/) · [BlueJammer-V2](https://github.com/EmenstaNougat/BlueJammer-V2) (jammer — reference only)
 - Research firmware: [Mousejack](https://github.com/BastilleResearch/mousejack), [nrf-research-firmware](https://github.com/BastilleResearch/nrf-research-firmware)
