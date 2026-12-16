@@ -358,7 +358,7 @@ ls -la /dev/marauder24 /dev/flock /dev/ble /dev/marauder5g /dev/scanner5g /dev/m
 - **Kismet:** `source=wlan1:type=linuxwifi` in `/etc/kismet/kismet.conf`; add user to `kismet` group; systemd unit `After=network.target`.
 - **Dashboard:** a small Flask + Socket.IO app that opens each `/dev/<symlink>` at 115200 and streams lines to a 800×480 page; one systemd unit, Chromium `--kiosk http://localhost:5000` on the 7" DSI.
 - **OLED monitor:** `luma.oled` script showing CPU temp / `get_throttled` / active tools; systemd unit.
-(The repo `BUILD-GUIDE.md` Appendix C has working unit templates — reuse them verbatim; just swap the device list to match this fleet, and **drop the RaspyJack/Orbic/VK-162 services you don't have**.)
+(The repo `BUILD-GUIDE.md` Appendix C has working unit templates — reuse them verbatim; just swap the device list to match this fleet, and **omit the RaspyJack/Orbic/VK-162 services for devices outside this build**.)
 
 ### 7.3 Fan control
 Add to `/boot/firmware/config.txt`: `dtoverlay=gpio-fan,gpiopin=18,temp=55000` (case fan on at 55 °C). The SoC Active Cooler is firmware-managed automatically.
@@ -367,7 +367,7 @@ Add to `/boot/firmware/config.txt`: `dtoverlay=gpio-fan,gpiopin=18,temp=55000` (
 - [ ] Every board has a stable `/dev/<name>` symlink across reboots
 - [ ] Kismet captures via PAU0F; dashboard auto-launches kiosk on the 7" DSI
 - [ ] OLED shows live vitals; fans respond to temp
-- [ ] No dangling services for absent hardware (RaspyJack/GPS/Orbic removed)
+- [ ] No unused services for hardware outside this build (RaspyJack/GPS/Orbic)
 
 ---
 
@@ -428,7 +428,7 @@ Dust caps on, lid latched, spray each penetration 30 s/side, open, inspect for i
 ## Open gaps (deliberate, from the owned fleet)
 - **No wired-Ethernet pentest node** (RaspyJack) — the Pi Zero 2 W is fried. Bay reserved; drop a working Zero 2 W + USB-Ethernet + 1.44" LCD HAT in later.
 - **No GPS** in fleet → Kismet/Flock wardriving runs without geotagging until you add a USB GPS (`gpsd` wiring is already in the repo guide).
-- **No IMSI-catcher (RayHunter)** — no Orbic in the owned fleet; out of scope here.
+- **RayHunter** runs on a separate Orbic RC400L hotspot. This build guide leaves out cellular IMSI-catcher detection.
 
 ---
 

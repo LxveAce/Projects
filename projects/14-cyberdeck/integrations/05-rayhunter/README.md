@@ -3,7 +3,7 @@
 > [Project 14. The cyberdeck](../../README.md) · [All integrations](../README.md)
 > See all the options in [projects/05-rayhunter](../../../05-rayhunter/)
 > **Deck role:** Stingray / IMSI-catcher detector (companion device)
-> **Status:** Need hardware (buy an Orbic RC400L, ~$20-30 used)
+> **Hardware for this build** — Orbic Speed RC400L hotspot (~$20-30 used).
 
 ---
 
@@ -33,7 +33,7 @@
 
 ## Parts from my inventory
 
-- Orbic Speed **RC400L** hotspot (used/renewed, ~$20-30) — **not yet owned**, must buy
+- Orbic Speed **RC400L** hotspot (used/renewed, ~$20-30)
 - USB cable for flashing (data-capable) — used once, from your PC
 - A WiFi-capable device (phone/laptop/Pi) to reach its web UI at `192.168.1.1:8080`
 - A deck USB charge port + short USB cable to keep it topped up (see [parts/power](../parts/power/))
@@ -48,7 +48,7 @@
 
 ### 1. Acquire & flash (one-time, off the deck)
 
-1. **Buy** an Orbic RC400L (eBay / Amazon renewed, ~$20-30). Kajeet RC400L is identical hardware.
+1. This setup uses an Orbic RC400L (eBay / Amazon renewed, ~$20-30). Kajeet RC400L is identical hardware.
 2. **Note the admin password:**
    - Verizon units: the WiFi password printed on the device *is* the admin password.
    - Kajeet/Smartspot units: default is `$m@rt$p0tc0nf!g`.

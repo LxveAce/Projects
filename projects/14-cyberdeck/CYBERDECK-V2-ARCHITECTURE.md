@@ -53,7 +53,7 @@ This plan supersedes the 2026-06-07 wiring table in `integrations/README.md` to 
 | 11–13 | **ESP32-S2U ×3** | ESP32-S2 (native USB, **no BLE**) | **BadUSB / keystroke-injection (HID)** | **SuperWiFiDuck** | S2's *native USB* = real USB-HID keyboard emulation over WiFi-managed DuckyScript — a capability **no other board in the fleet has**. (S2 has no Bluetooth, so it's wasted on BLE work; this is its killer app.) Spares/multi-payload. |
 | 14 | **LILYGO T-Display-S3** | ESP32-S3 + 1.9" TFT | **Handheld Flock/OUI-Spy detector + detachable field tool** | **Flock-You / OUI-Spy** (primary); Bruce/GhostESP as alt | The Flock ALPR WiFi-promiscuous "receiver-address" catch is **documented to need an ESP32-S3** — the T-Display-S3 is the *right* chip + has a screen + LiPo for grab-and-go counter-surveillance. |
 | 15 | **CYD #1 (2432S028R)** | Classic ESP32 + 2.8" touch | **Standalone touchscreen Marauder** | **Marauder (CYD build)** | Self-contained touch Marauder — usable on-deck or pulled out; no Pi needed. |
-| 16 | **CYD #2 (2432S028R)** | Classic ESP32 + 2.8" touch | **Multi-protocol attack station (Sub-GHz/NFC/2.4 raw)** | **HaleHound-CYD** | HaleHound turns the CYD into a touch multitool and **breaks out CC1101 (Sub-GHz), NRF24L01+PA/LNA (2.4 raw/Mousejack), PN532 (NFC)** — your owned modules. Touch UI + SD loot + OTA. |
+| 16 | **CYD #2 (2432S028R)** | Classic ESP32 + 2.8" touch | **Multi-protocol attack station (Sub-GHz/NFC/2.4 raw)** | **HaleHound-CYD** | HaleHound turns the CYD into a touch multitool and **breaks out CC1101 (Sub-GHz), NRF24L01+PA/LNA (2.4 raw/Mousejack), PN532 (NFC)**. Touch UI + SD loot + OTA. |
 | 17 | **AITRIP 4" ST7796** | ESP32 + 4" touch | **Secondary touch panel / Bruce or HaleHound** | **Bruce** (good ST7796/TFT_eSPI support) | Bigger touch real-estate for a bench multitool or as the deck's local touch console; Bruce drives ST7796 well. |
 | 18 | **Heltec LoRa V3** | ESP32-S3 + SX1262 | **Off-grid LoRa mesh (915MHz)** | **Meshtastic** (running) | The only LoRa radio; Meshtastic = off-grid comms/telemetry. One firmware per board, so it stays a dedicated mesh node (detach to deploy as a remote mesh point). |
 | — | **Panda PAU0F** | MT7921 (WiFi6E) | **Kismet primary capture** | (Linux driver) | Pi-attached, monitor-mode 2.4/5/6GHz capture for Kismet — the deck's serious survey NIC. |
@@ -66,7 +66,7 @@ This plan supersedes the 2026-06-07 wiring table in `integrations/README.md` to 
 
 ## 3. Unique-capability matrix (what each radio does that none other can)
 
-| Capability | ONLY hardware in your fleet that does it | Notes / why unique |
+| Capability | Which board I use | Notes / why unique |
 |---|---|---|
 | **5GHz active deauth** | **BW16 ×3 (RTL8720DN)** | C5 can *monitor/scan* 5GHz, but mature 5GHz *deauth* is the BW16/Vampire's job. Classic ESP32/S2/S3 are 2.4GHz-only. |
 | **5GHz scan / monitor / WiFi6 recon** | **Waveshare C5 ×2** | Native dual-band WiFi6 SoC; runs full Marauder/GhostESP on 2.4+5. |
@@ -76,7 +76,7 @@ This plan supersedes the 2026-06-07 wiring table in `integrations/README.md` to 
 | **NFC/RFID 13.56MHz read/write/emulate** | **CYD #2 (HaleHound + PN532)** | Your PN532 V3 + S50 cards. |
 | **Raw 2.4GHz NRF24 analyzer / Mousejack research** | **CYD #2 (HaleHound) or HaleHound/ESP32-DIV w/ NRF24+PA/LNA** | Wireless mouse/keyboard (Logitech/MS) recon; lawful research only. |
 | **Flock/ALPR WiFi-promiscuous detection** | **T-Display-S3 (Flock-You/OUI-Spy)** | Receiver-address catch technique needs an **S3**; classic Gold is a weaker fit. |
-| **IMSI-catcher / stingray detection (cellular)** | **Orbic RC400L (RayHunter)** *(to buy)* | Only cellular-aware device; ADB-forwarded to the Pi dashboard. |
+| **IMSI-catcher / stingray detection (cellular)** | **Orbic RC400L (RayHunter)** | Only cellular-aware device; ADB-forwarded to the Pi dashboard. |
 | **WiFi 6E (6GHz) survey capture** | **Panda PAU0F + Kismet** | Only 6GHz-capable radio; Pi-side. |
 | **Touchscreen standalone operation (no Pi)** | **CYD ×2, AITRIP 4", T-Display-S3** | Pull-and-go tools that survive a dead brain. |
 
@@ -155,7 +155,7 @@ BW16 ×3: only 1–2 need external bulkheads; the others can run internal PCB-an
 8. **Heltec V4 case** (already owned per inventory) — confirm it fits V3; otherwise grab a V3 case for the detachable mesh node.
 
 **Tier 3 — nice-to-have / future**
-9. **CC1101 + NRF24 + PN532 wiring harness/perfboard** for CYD #2 HaleHound (I have the modules and still need a clean breakout to the CYD pins).
+9. **CC1101 + NRF24 + PN532 wiring harness/perfboard** for CYD #2 HaleHound (my parts list covers the modules, but I still need a breakout to the CYD pins).
 10. **A second dual-band antenna or two** if you externalize more than one BW16.
 11. **Pelican 1300 + foam / DIN-rail / L-brackets** for the chassis build (no 3D printer).
 
